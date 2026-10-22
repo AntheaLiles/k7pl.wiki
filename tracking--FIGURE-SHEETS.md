@@ -5,40 +5,48 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # Figure sheets
 
-**Status:** OPEN. Findings listed for the owner; nothing in `spec/` was changed to produce this file.
-**Snapshot:** `main` at `7d522ab` (2026-10-20).
+**Status:** CLOSED (2026-10-22). All sixteen findings FS-01–FS-16 are resolved at source level. The twelve manifest figures were visually reviewed, their generated HTML SVG accessibility metadata was verified, and the figure-relevant CI workflow passed. This closure resolves diagram/text mismatches; it does not claim proofs of the underlying mathematical or runtime properties.
+**Audit baseline:** `main` at `c97dc2957d83f2ada7ade0e1681cdeec5f4ff710` (2026-10-22).
+**Remediation:** branch `fix/figure-sheets-closure-2026-10-22`, PR #273. The historical finding descriptions below are superseded by the Resolution register; they are retained as audit provenance.
 **Nature:** tracking register (item 30). One sheet per figure of the specification: what the TikZ
 source draws, compared with the caption, the alt text, the long description and the text around the
 figure.
 
 ## How the sheets were made
 
-- **Read from the TikZ source, not from a rendered image.** Each sheet transcribes the nodes and
-  arrows of `spec/figures/tikz/<source>.tex`, the twelve sources listed in
-  [`spec/figures/tikz/manifest.json`](https://github.com/AntheaLiles/k7pl/blob/5fb60fe151d8a9f5aa3e0f39a941b982c9f42454/spec/figures/tikz/manifest.json). No SVG or PDF was opened. Positions
-  ("left", "below", "loop") are read from the coordinates and the `positioning` keys of the source;
-  what a reader sees after rendering (overlaps, legibility, colour) was not checked.
+- **Original audit method.** The initial sheets transcribed the nodes and arrows of
+  `spec/figures/tikz/<source>.tex`, the twelve sources listed in
+  [`spec/figures/tikz/manifest.json`](https://github.com/AntheaLiles/k7pl/blob/e69f1d36187ae6197eb368463d654e98a17a80c2/spec/figures/tikz/manifest.json), without opening rendered SVG/PDF
+  assets. Positions ("left", "below", "loop") were read from coordinates and TikZ positioning keys.
+  This describes the audit baseline only. On PR #273, all twelve figure renders were subsequently reviewed
+  at readable scale; the latest revisions to the session automaton, fragment nesting and circuit breaker
+  were recompiled and visually checked. Final-head CI and the corresponding HTML metadata remain pending.
 - Labels are copied as written in the source: TeX math is kept as written (`$\Delta_{\omega}$`), a
   `\\` line break is shown as ` / `, `\_` as `_`, and `---` as `—`.
 - The caption (`:::caption`), the alt text (`alt :=`), the long description (`:::desc`) and the note
   (`:::note`) come from the `::::figure` block in `spec/`. Line numbers are those of the snapshot.
-- **Cited text.** Only `fig:comp-process` is cited by `{num}` (C6 `LeProcessusDeCompilation.lean:27`).
-  The other eleven figures are placed in the text without a reference; for them, "adjacent text" is
-  the paragraph before and after the block, plus the passages elsewhere that describe the same
-  object, found by searching the labels drawn. Each sheet names the passages it used.
-- **Rule applied.** Owner's decision 51 (2026-10-19, [`DECISIONS.md`](tracking--DECISIONS)): « le dessin fait
-  toujours foi et l'alt-text doit correspondre au dessin ». The decision covers the alt text. It does
-  not authorise changes to captions, descriptions or body text: the findings below are listed for the
-  owner, not applied.
+- **Citations in the original audit baseline.** Initially only `fig:comp-process` was cited by `{num}` (C6
+  `LeProcessusDeCompilation.lean:27`). PR #273 adds a `{num}` reference to `fig:session-dualite` beside
+  the explanation of session duality and moves that figure beside the reference. The other ten figures
+  remain without a `{num}` reference; for them, the adjacent text is the paragraph before and after the
+  block plus passages elsewhere that describe the same object. Each historical sheet names the passages
+  used in the baseline review.
+- **Rule for the initial audit.** Owner's decision 51 (2026-10-19, [`DECISIONS.md`](tracking--DECISIONS)): « le dessin fait
+  toujours foi et l'alt-text doit correspondre au dessin ». That decision directly governs alt text; it did
+  not by itself authorize changes to captions, descriptions or body text. Accordingly, the initial audit
+  recorded those findings without applying them. The owner later requested this remediation PR, which
+  applies warranted source, caption, description and prose changes while keeping unproved mathematical
+  and runtime claims explicitly scoped.
 - **Kinds of finding.** *Mismatch*: the drawing and a text say different things. *Omission*: one of
   them shows or states something the other leaves out, without contradiction (only omissions that a
   reader could notice are listed). *Interpretation*: the finding depends on a reading that the text
   does not settle; it is marked as such and is a question, not a verdict.
 
-## Alt texts fixed in `59c5493`: verification
+## Historical verification of alt texts fixed in `59c5493`
 
-Commit `59c5493` rewrote four alt texts to match the drawings. Each was compared again with its TikZ
-source on the snapshot:
+Commit `59c5493` rewrote four alt texts to match the drawings on the earlier audit snapshot. This table
+records that historical check, not the final source state: PR #273 has since revised several of these
+figures again. The Resolution register below records current remediation.
 
 | Figure | Alt text now says | Drawing | Verdict |
 |---|---|---|---|
@@ -55,22 +63,59 @@ contradicts its drawing (details in each sheet).
 
 | # | Label | Source | Block | Alt vs drawing | Findings |
 |--:|---|---|---|---|---|
-| 1 | `fig:comp-process` | `compilation-pipeline.tex` | C6 `LeProcessusDeCompilation.lean:47` | matches | FS-01 (mismatch), FS-02 (acknowledged by the text) |
-| 2 | `fig:session-automate` | `session-protocol.tex` | C3 `LesContraintesDeValeur.lean:140` | matches | FS-03 (interpretation) |
+| 1 | `fig:comp-process` | `compilation-pipeline.tex` | C6 `LeProcessusDeCompilation.lean:47` | matches | resolved: FS-01–02 |
+| 2 | `fig:session-automate` | `session-protocol.tex` | C3 `LesContraintesDeValeur.lean:140` | matches | resolved: FS-03 |
 | 3 | `fig:modalites-structurelles` | `structural-modes.tex` | C3 `LeSystemeGradue.lean:315` | matches | none |
-| 4 | `fig:specialisation-couches` | `specialisation-du-jugement.tex` | C1 `AxiomatiqueGerminale.lean:824` | matches | FS-04 (omission), FS-05 (mismatch) |
-| 5 | `fig:dualite-algebre-coalgebre` | `co-algebra-duality.tex` | C2 `AlgebresCoalgebresEtPointsFixes.lean:458` | matches | FS-06 (interpretation) |
-| 6 | `fig:fragments-emboites` | `fragments-nestings.tex` | C2 `ComonadeExponentielleEtFragments.lean:681` | matches | FS-07 (interpretation) |
-| 7 | `fig:session-dualite` | `session-protocol-as-dual-exchange.tex` | C3 `LesContraintesDeValeur.lean:339` | matches | FS-08 (placement) |
-| 8 | `fig:rexp-complexite` | `rexp-hierarchy-complexity.tex` | C4 `EchelleLocale.lean:162` | matches | FS-09 (mismatch), FS-10 (mismatch), FS-11 (interpretation) |
-| 9 | `fig:arene-partition` | `soa-partitionning.tex` | C4 `EchelleDeLActeur.lean:113` | matches | FS-12 (omission) |
+| 4 | `fig:specialisation-couches` | `specialisation-du-jugement.tex` | C1 `AxiomatiqueGerminale.lean:824` | matches | resolved: FS-04–05 |
+| 5 | `fig:dualite-algebre-coalgebre` | `co-algebra-duality.tex` | C2 `AlgebresCoalgebresEtPointsFixes.lean:458` | matches | resolved: FS-06 |
+| 6 | `fig:fragments-emboites` | `fragments-nestings.tex` | C2 `ComonadeExponentielleEtFragments.lean:681` | matches | resolved: FS-07 |
+| 7 | `fig:session-dualite` | `session-protocol-as-dual-exchange.tex` | C3 `LesContraintesDeValeur.lean:162` | matches | resolved: FS-08 |
+| 8 | `fig:rexp-complexite` | `rexp-hierarchy-complexity.tex` | C4 `EchelleLocale.lean:167` | matches | resolved: FS-09–11 |
+| 9 | `fig:arene-partition` | `soa-partitionning.tex` | C4 `EchelleDeLActeur.lean:113` | matches | resolved: FS-12 |
 | 10 | `fig:acteur-cycle-de-vie` | `virtual-actor-lca.tex` | C4 `EchelleDuSysteme.lean:65` | matches | none |
-| 11 | `fig:circuit-breaker` | `session-circuit-breaker.tex` | C4 `EchelleDuSysteme.lean:647` | matches | FS-13 (mismatch), FS-14 (interpretation), FS-15 (placement) |
-| 12 | `fig:cycle-reactif` | `unidirectionnal-reactive-cycle.tex` | C7 `EtudeDeCasIArchitectureReactiveNative.lean:37` | matches | FS-16 (mismatch) |
+| 11 | `fig:circuit-breaker` | `session-circuit-breaker.tex` | C4 `EchelleDuSysteme.lean:555` | matches | resolved: FS-13–15 |
+| 12 | `fig:cycle-reactif` | `unidirectionnal-reactive-cycle.tex` | C7 `EtudeDeCasIArchitectureReactiveNative.lean:37` | matches | resolved: FS-16 |
 
 Paths in the sheets are relative to `spec/Spec/` unless they start with `spec/`.
 
-## Sheets
+
+## Resolution register
+
+The following edits are present on PR #273. “Resolved” here means that the internal mismatch or under-specification recorded by the sheet has been corrected at source level; it does not assert that the underlying mathematical or runtime property has been proved.
+
+| Finding | Resolution applied |
+|---|---|
+| FS-01 | Phase 1.5 is labelled as configuration analysis including acyclicity; Phase 2.5 is configuration resolution. The surrounding text uses the same numbering. |
+| FS-02 | The compilation diagram now shows the Phase 5/6 iteration to stabilisation; caption, alt text, long description and prose agree. |
+| FS-03 | Automaton states are named `SEND_INT` and `RECV_BOOL`, describing the action still to perform. |
+| FS-04 | The layer-3 grade domain and non-empty affine context at layer 2 are shown in the specialisation diagram. |
+| FS-05 | Layer 1 uses the domain equality `𝒢 = 𝒢_budget`, not membership of a budget value in a grade. |
+| FS-06 | The diagram shows the same initial algebra as a terminal `F^op`-coalgebra in `C^op`; it no longer conflates it with `νF` in `C`. |
+| FS-07 | The description limits nesting to structural-rule sets and explicitly disclaims unproved inclusion functors and typing realisation. |
+| FS-08 | The dual-exchange diagram has been moved beside the prose that explains session duality and is cited there. |
+| FS-09–10 | The figure and table now cover all four annotations, including `@backtrack` and `@polynomial`. |
+| FS-11 | The misleading unlabelled hierarchy arrows are removed; the four annotations are shown as a classification, not a total order. |
+| FS-12 | The caption no longer claims SWMR; the description says the figure depicts disjoint write capabilities only. |
+| FS-13 | Already corrected on `main` by PR #263. The current body text, caption, alt and description consistently use “fibrille”; re-verified during this pass. |
+| FS-14 | The undefined `F` and the claim of zero cost for it are removed. Rejection is local to the runtime; its operations are attributed to the runtime, and no reply to the peer is asserted because the specification does not require one. |
+| FS-15 | The circuit-breaker figure is placed directly after the paragraph that explains it. |
+| FS-16 | The diagram adds DOM application and labels the return edge as a later external event; text and alt no longer imply that applying patches creates the next event. |
+
+### Validation
+
+- [x] Manually inspect all twelve figure renders at readable scale, including arrow routing, overlap and line wrapping. The latest source versions of `session-protocol`, `fragments-nestings` and `session-circuit-breaker` were recompiled and checked after their last layout edits.
+- [x] Inspect the generated HTML SVGs from the figure source revision `2f6eabbcbac6b82fcc75fb1f908e7c372379526a`: all twelve manifest SVGs have `role="img"`, `aria-labelledby`, `aria-describedby`, a non-empty `<title>` and a non-empty `<desc>`. Verified in the `spec-html` artifact from [CI run 39753065113](https://github.com/AntheaLiles/k7pl/actions/runs/39753065113) (artifact `12414054700`).
+- [x] Pass the figure-relevant GitHub Actions checks on source revision `2f6eabbcbac6b82fcc75fb1f908e7c372379526a`: [CI run 39753065113](https://github.com/AntheaLiles/k7pl/actions/runs/39753065113) completed successfully, including the TikZ-generation and generated-HTML-image validation jobs.
+- [x] Fix the render defects found during review: session-state label clearance, fragment-sheet label room and circuit-breaker note/lifeline overlap.
+
+
+**Additional accessibility cleanup:** the French alt texts for `fig:fragments-emboites`,
+`fig:arene-partition`, `fig:circuit-breaker`, `fig:cycle-reactif` and `fig:specialisation-couches` now use
+correct accents. This was a spelling/accessibility correction, not a separate FS finding.
+
+## Original audit sheets (historical snapshot)
+
+The following per-figure sheets preserve the descriptions and findings as first recorded against the audit baseline. They are not the current status of those findings: the Resolution register above supersedes each finding ID. The current TikZ sources and Verso blocks on PR #273 are the authoritative remediation evidence.
 
 ### 1. `fig:comp-process` — compilation pipeline
 
@@ -409,19 +454,16 @@ three layers and the point where it closes the cycle.
 ## Out of scope
 
 - `spec/figures/services-lsp.svg` and `services-lsp.pdf` are not declared by any `::::figure` block and
-  have no TikZ source; their fate is question (5) of the « TikZ en production » row of
+  have no TikZ source; their fate remains question (5) of the « TikZ en production » row of
   [`DECISIONS.md`](tracking--DECISIONS).
-- Four alt texts are written without accents (`fig:fragments-emboites`, `fig:arene-partition`,
-  `fig:circuit-breaker`, `fig:cycle-reactif`) and one mostly without (`fig:specialisation-couches`).
-  This is a matter of spelling, not of agreement with the drawing; it is listed so that the owner can
-  decide whether it falls under decision 51.
 
-## Remaining actions
+## Closure evidence
 
-| Action | Owner | Status |
-|---|---|---|
-| Decide FS-01, FS-05, FS-09, FS-10 and FS-16 (text or drawing to change) | owner | HUMAN ACTION REQUIRED |
-| Close FS-13 (text changed by PR #263) | owner merges PR #263 | PREPARED |
-| Answer the interpretation questions FS-03, FS-06, FS-07, FS-11 and FS-14 | owner (FS-06: with the formal reviewer) | HUMAN ACTION REQUIRED |
-| Decide the placement questions FS-08 and FS-15, and the omissions FS-04 and FS-12 | owner | HUMAN ACTION REQUIRED |
-| Check the rendered SVG and PDF of each figure against these sheets | maintainer | FUTURE |
+The figure register is closed for the twelve sources declared by `spec/figures/tikz/manifest.json`.
+
+- Source revision reviewed: `2f6eabbcbac6b82fcc75fb1f908e7c372379526a` on PR #273.
+- Rendered outputs: the `tikz-figure-assets` artifact (`12414253396`) contains a PDF/SVG pair for every manifest entry. All twelve PDF renders were inspected for legibility, line wrapping, arrow routing and overlaps.
+- Published HTML: the `spec-html` artifact (`12414054700`) contains the twelve referenced figure SVGs. Each has `role="img"`, `aria-labelledby`, `aria-describedby`, a non-empty `<title>` and a non-empty `<desc>`. The figure-image validation job passed.
+- CI: [run 39753065113](https://github.com/AntheaLiles/k7pl/actions/runs/39753065113) completed successfully on that source revision. The follow-up commit that closes this register changes only this tracking document; it does not alter the validated specification or figure sources.
+
+The independent K7PL formal-semantics workflow is tracked separately from the figure-sheet criteria. The unrelated `services-lsp.svg/pdf` decision remains outside this twelve-figure register.
