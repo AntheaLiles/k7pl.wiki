@@ -1,0 +1,57 @@
+<!--
+SPDX-FileCopyrightText: 2026 Cyprien PIERRE
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
+# K operational semantics — prototype
+
+This document describes an executable K semantics for an experimental sublanguage of K7PL.
+The editable source of the definition is the K block of `spec/Spec/CodeArtifacts.lean`; the
+Python block of the same page holds the checker for the example programs. `lake exe spec
+--extract-code-only` generates `src/k/.build/generated/semantics.k` and
+`src/k/.build/generated/check_k_examples.py`. These artefacts are ignored by Git and must not be
+edited directly. The source programs are in `tests/examples/` and use the `.k7` extension.
+
+## Scope
+
+| Construct | K representation | Behaviour |
+|---|---|---|
+| Integer literal | builtin `Int` | Integer value |
+| Boolean literal | builtin `Bool` | Boolean value |
+| `(+ e1 e2)` | `k7Add` | Strict integer addition, left to right |
+| `(< e1 e2)` | `k7Lt` | Integer comparison |
+| `(select c e1 e2)` | `k7Select` | Evaluates the condition, then selects a branch |
+| Base types | `IntType`, `BoolType` | Partial classifier `typeOf` |
+
+The examples run by CI are `(+ 1 (+ 2 3)) → 6` and
+`(select (< 1 2) (+ 1 2) (+ 10 20)) → 3`.
+
+## Reproduce
+
+From the repository root, with K available:
+
+```sh
+make k-check
+krun --definition src/k/.build/kompiled tests/examples/add.k7
+```
+
+To also run the export to Lean, the proofs and the Verso exposition, with `klean`
+`kframework==7.1.337` and Lean `v4.34.0`:
+
+```sh
+make formal-chain
+```
+
+## Trust boundary
+
+`klean` consumes the K definition compiled to KORE and generates a `Rewrites` relation on
+complete K configurations, including the auxiliary strictness transitions (heat/cool) and the
+continuation frames. The Lean package proves `preservation`/`progress` for the expression
+relation `SurfaceStep` and the preservation of `MachineTyping` for the generated relation
+`Rewrites` of the sublanguage. The axiom audit allows `[propext]` and forbids `sorryAx`.
+
+The K function `typeOf` is not exported as `Rewrites` rules; its correspondence with the
+structural Lean judgement `HasType` remains to be proved. The result does not formalise the
+fragments of resources, grades, effects, actors, capabilities, or the complete normative grammar.
+The KORE→Lean translation, the hooked functions and the fidelity of this definition to the
+specification are separate trust obligations.

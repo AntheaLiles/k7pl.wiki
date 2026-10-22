@@ -1,0 +1,27 @@
+# Documentation index: research
+
+Generated from the canonical K7PL docs/ tree.
+
+- [B — reprise après ta correction](research--2026-09-08-analyse-b-approfondie) (research/2026-09-08-analyse-b-approfondie.md)
+- [B et F — les deux analyses demandées](research--2026-09-08-analyse-b-et-f) (research/2026-09-08-analyse-b-et-f.md)
+- [F — le focus de recherche, route 4, conduit](research--2026-09-09-focus-f-route-4) (research/2026-09-09-focus-f-route-4.md)
+- [Comparative study: `∥` and `vmap`, fork-join versus interleaving](research--2026-10-06-study-parallel-fork-interleaving) (research/2026-10-06-study-parallel-fork-interleaving.md)
+- [Comparative study: the time thread of the fibril spawned by `spawn`](research--2026-10-06-study-spawn-time-thread) (research/2026-10-06-study-spawn-time-thread.md)
+- [Préambule de l'ancienne annexe E (Présentation formelle)](research--ancienne-annexe-e-preambule) (research/ancienne-annexe-e-preambule.md)
+- [Arc G, temps 3 — la collecte des noms](research--arc-g-collecte) (research/arc-g-collecte.md)
+- [Arc G — la méthode de nommage](research--arc-g-methode) (research/arc-g-methode.md)
+- [Error codes and missing premise (`FACT-09`, `PORT-07`) (PR #10 archive)](research--codes-and-premises-archive-pr10) (research/codes-and-premises-archive-pr10.md)
+- [Commentaires d'auteur retirés du texte du manuscrit](research--commentaires-du-manuscrit) (research/commentaires-du-manuscrit.md)
+- [K7PL — le corpus, et ce qu'il permet de lire](research--corpus) (research/corpus.md)
+- [Instruction de `ARB-PR-04` — ce que le document promet pour le rejeu bit-à-bit](research--instruction-arb-pr-04-rejeu-binaire) (research/instruction-arb-pr-04-rejeu-binaire.md)
+- [Chantier K — Assurance de conformité outillée avec Lean 4](research--LEAN-COMPLIANCE-ASSURANCE) (research/LEAN-COMPLIANCE-ASSURANCE.md)
+- [Note de décision — recherche d’assurance de conformité avec Lean](research--LEAN-COMPLIANCE-DECISION) (research/LEAN-COMPLIANCE-DECISION.md)
+- [K7PL — les manques de corpus](research--manques) (research/manques.md)
+- [Positioning against graded and quantitative type systems](research--POSITIONING) (research/POSITIONING.md)
+- [K7PL — les ensembles de questions de recherche](research--questions) (research/questions.md)
+- [QA-28 — toute liaison a-t-elle besoin des quatre composantes du grade ?](research--rapport-qa-28) (research/rapport-qa-28.md)
+- [Registre empirique — les entrées G](research--registre-empirique) (research/registre-empirique.md)
+- [Research demonstrator: requirement-to-evidence traceability](research--REQUIREMENT-EVIDENCE-MODEL) (research/REQUIREMENT-EVIDENCE-MODEL.md)
+- [Sources des propagations de singularités (`BLOQ-12`, `IMPL-07`)](research--sources-singularites) (research/sources-singularites.md)
+- [Revue du corpus négatif SPDX 2.3 — issue #122](research--SPDX-NEGATIVE-CORPUS-REVIEW) (research/SPDX-NEGATIVE-CORPUS-REVIEW.md)
+- [T-68: the primitive vocabulary proposal and its analysis against the manuscript (PR #10 archive extracts)](research--t68-vocabulary-proposal-archive-pr10) (research/t68-vocabulary-proposal-archive-pr10.md)
