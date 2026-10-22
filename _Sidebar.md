@@ -22,4 +22,3 @@
 - [security](K7PL--Index--security)
 - [security/workstreams](K7PL--Index--security--workstreams)
 - [tracking](K7PL--Index--tracking)
-- [tracking/tikz-poc](K7PL--Index--tracking--tikz-poc)

@@ -8,7 +8,6 @@ Generated from the canonical K7PL docs/ tree.
 - [Décisions — ce qui est tranché, ce qui attend](tracking--DECISIONS) (tracking/DECISIONS.md)
 - [Factorisations refusées — et pourquoi](tracking--factorisations-refusees) (tracking/factorisations-refusees.md)
 - [PR-02 Campaign Cards — Status by Card](tracking--FICHES-PR02) (tracking/FICHES-PR02.md)
-- [Figure sheets](tracking--FIGURE-SHEETS) (tracking/FIGURE-SHEETS.md)
 - [Hypothèses de module et obstacles outils (`IMPL-09`)](tracking--hypotheses-de-module) (tracking/hypotheses-de-module.md)
 - [Inventaire de l'enveloppe interactive K7PL](tracking--INTERACTIVE-EXPLORATION-INVENTORY) (tracking/INTERACTIVE-EXPLORATION-INVENTORY.md)
 - [K7PL — Plan de réalisation de l'enveloppe interactive](tracking--INTERACTIVE-EXPLORATION-PLAN) (tracking/INTERACTIVE-EXPLORATION-PLAN.md)

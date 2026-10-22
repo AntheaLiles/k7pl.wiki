@@ -14,9 +14,9 @@ SPDX-License-Identifier: CC-BY-4.0
 Owner's rule, verbatim: « seule la spec/ est en français, le reste doit être en anglais »
 ("only spec/ is in French; everything else must be in English"). Code, identifiers, comments,
 docstrings, documentation, tracking, agent and rule files, issues, pull requests and commit messages
-are written in English. The rule is stated in [`CONTRIBUTING.md`](https://github.com/AntheaLiles/k7pl/blob/e69f1d36187ae6197eb368463d654e98a17a80c2/CONTRIBUTING.md#languages),
-[`.claude/CLAUDE.md`](https://github.com/AntheaLiles/k7pl/blob/e69f1d36187ae6197eb368463d654e98a17a80c2/.claude/CLAUDE.md), [`.claude/rules/documentation.md`](https://github.com/AntheaLiles/k7pl/blob/e69f1d36187ae6197eb368463d654e98a17a80c2/.claude/rules/documentation.md)
-and [`.claude/skills/writing-rules.md`](https://github.com/AntheaLiles/k7pl/blob/e69f1d36187ae6197eb368463d654e98a17a80c2/.claude/skills/writing-rules.md), §2. No CI check
+are written in English. The rule is stated in [`CONTRIBUTING.md`](https://github.com/AntheaLiles/k7pl/blob/168dda1dc18abc28520aa49e147df1c21687dc1f/CONTRIBUTING.md#languages),
+[`.claude/CLAUDE.md`](https://github.com/AntheaLiles/k7pl/blob/168dda1dc18abc28520aa49e147df1c21687dc1f/.claude/CLAUDE.md), [`.claude/rules/documentation.md`](https://github.com/AntheaLiles/k7pl/blob/168dda1dc18abc28520aa49e147df1c21687dc1f/.claude/rules/documentation.md)
+and [`.claude/skills/writing-rules.md`](https://github.com/AntheaLiles/k7pl/blob/168dda1dc18abc28520aa49e147df1c21687dc1f/.claude/skills/writing-rules.md), §2. No CI check
 enforces it.
 
 **Owner's decisions of 2026-10-19** (answers to the questions this register raised):

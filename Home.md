@@ -1,4 +1,4 @@
-> This wiki is generated from docs/README.md at commit e69f1d36187a (source commit: https://github.com/AntheaLiles/k7pl/commit/e69f1d36187ae6197eb368463d654e98a17a80c2). Edit source files in docs/ through a pull request; this wiki is a publication target, not a source of truth.
+> This wiki is generated from docs/README.md at commit 168dda1dc18a (source commit: https://github.com/AntheaLiles/k7pl/commit/168dda1dc18abc28520aa49e147df1c21687dc1f). Edit source files in docs/ through a pull request; this wiki is a publication target, not a source of truth.
 >
 > [Publication provenance](K7PL--Publication) · [Page manifest](Publication-manifest.json)
 
@@ -21,13 +21,13 @@ Start with:
 
 - [Architecture](ARCHITECTURE): project structure, conceptual layers, and relationships between specification, formalisation, implementation, proofs, and tests.
 - [Research](RESEARCH): scientific problem, hypothesis, object, expected contributions, and validation strategy.
-- [Specification](https://github.com/AntheaLiles/k7pl/tree/e69f1d36187ae6197eb368463d654e98a17a80c2/spec): the normative language specification.
+- [Specification](https://github.com/AntheaLiles/k7pl/tree/168dda1dc18abc28520aa49e147df1c21687dc1f/spec): the normative language specification.
 - [Interactive exploration](tracking--INTERACTIVE-EXPLORATION): architecture and current prototype scope.
 - [Interactive exploration plan](tracking--INTERACTIVE-EXPLORATION-PLAN): user stories, acceptance criteria, implementation status and validation gates.
 - [Interactive exploration inventory](tracking--INTERACTIVE-EXPLORATION-INVENTORY): canonical sources, generators, validators and current limits.
 - [Navigation prototype](tracking--NAVIGATION-PROTOTYPE): implementation contract, all-page coverage and deployment/usage limits.
 - [Navigation semantic model](tracking--NAVIGATION-SEMANTIC-MODEL): allowed relation types, provenance and epistemic-status boundaries.
-- [Navigation graph implementation](https://github.com/AntheaLiles/k7pl/blob/e69f1d36187ae6197eb368463d654e98a17a80c2/scripts/ci/navigation_graph/README.md): generated HTML graph, node/edge contracts, build commands and validation limits.
+- [Navigation graph implementation](https://github.com/AntheaLiles/k7pl/blob/168dda1dc18abc28520aa49e147df1c21687dc1f/scripts/ci/navigation_graph/README.md): generated HTML graph, node/edge contracts, build commands and validation limits.
 - [Proof visualization roadmap](tracking--PROOF-VISUALIZATION-ROADMAP): Paperproof extraction workspace, static site views, source provenance and remaining extension gates.
 - [Proof visualization coverage matrix](tracking--PROOF-VISUALIZATION-COVERAGE): evidence-based coverage by proof form, tactic, context, data provenance, and HTML/PDF integration.
 - [Proof visualization human review](tracking--PROOF-VISUALIZATION-HUMAN-REVIEW): browser/PDF inspection checklist separate from automated CI evidence.
@@ -43,10 +43,10 @@ Start with:
 ## Work on K7PL
 
 - [Method](METHOD): current methodological rules for producing and evaluating project artefacts.
-- [CONTRIBUTING.md](https://github.com/AntheaLiles/k7pl/blob/e69f1d36187ae6197eb368463d654e98a17a80c2/CONTRIBUTING.md): contribution workflow and repository rules.
+- [CONTRIBUTING.md](https://github.com/AntheaLiles/k7pl/blob/168dda1dc18abc28520aa49e147df1c21687dc1f/CONTRIBUTING.md): contribution workflow and repository rules.
 - [Figures and rendering](tracking--INTERACTIVE-EXPLORATION-PLAN): figure contract, accessibility rules and the PDF/UA protocol (figures sub-plan); the figure inventory is in [the interactive envelope inventory](tracking--INTERACTIVE-EXPLORATION-INVENTORY), § 7.
-- [src/](https://github.com/AntheaLiles/k7pl/tree/e69f1d36187ae6197eb368463d654e98a17a80c2/src): Lean implementation.
-- [tests/](https://github.com/AntheaLiles/k7pl/tree/e69f1d36187ae6197eb368463d654e98a17a80c2/tests): executable tests.
+- [src/](https://github.com/AntheaLiles/k7pl/tree/168dda1dc18abc28520aa49e147df1c21687dc1f/src): Lean implementation.
+- [tests/](https://github.com/AntheaLiles/k7pl/tree/168dda1dc18abc28520aa49e147df1c21687dc1f/tests): executable tests.
 
 ## Review K7PL
 
@@ -57,9 +57,9 @@ Start with:
 
 The documentation tree has been reorganized into explicit epistemic areas: `tracking/`, `history/`, `peer-review/`, `research/`, `method/`, `bibliography/`, `migration/`, `archives/`, and `security/`. No current document should silently become normative merely because it is old or detailed.
 
-The completed coherence-review workstream is preserved as a dated record in [history/2026-10-09-coherence-review.md](history--2026-10-09-coherence-review); its checklist is historical evidence, not an active task list. The OpenSSF checklist and initial remediation plan are likewise retained under history/; use the active security roadmap and human-action register for current work.
+The completed coherence-review workstream is preserved as a dated record in [history/2026-10-09-coherence-review.md](history--2026-10-09-coherence-review); its checklist is historical evidence, not an active task list. The closed figure-sheet audit and TikZ proof of concept are likewise retained under `history/`, not as active tracking. The closed figure-sheet audit and TikZ proof of concept are likewise retained under `history/`, not as active tracking. The OpenSSF checklist and initial remediation plan are likewise retained under history/; use the active security roadmap and human-action register for current work.
 
-See also [archives/](https://github.com/AntheaLiles/k7pl/tree/e69f1d36187ae6197eb368463d654e98a17a80c2/docs/archives) for frozen historical implementation material.
+See also [archives/](https://github.com/AntheaLiles/k7pl/tree/168dda1dc18abc28520aa49e147df1c21687dc1f/docs/archives) for frozen historical implementation material.
 
 See [migration/](migration--README) for the controlled migration register and its execution state.
 

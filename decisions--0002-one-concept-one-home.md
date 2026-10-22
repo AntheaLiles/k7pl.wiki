@@ -114,7 +114,7 @@ None of these checks exists in the repository yet.
 - Role placeholders replaced by the single decision-maker
   ([ADR-0011](decisions--0011-decision-records-roles-and-workstream-n)).
 - « PR-1 » is principle 1 of the plan (« one concept, one home »); the repository's PR template
-  is [`.github/PULL_REQUEST_TEMPLATE.md`](https://github.com/AntheaLiles/k7pl/blob/e69f1d36187ae6197eb368463d654e98a17a80c2/.github/PULL_REQUEST_TEMPLATE.md) and has no
+  is [`.github/PULL_REQUEST_TEMPLATE.md`](https://github.com/AntheaLiles/k7pl/blob/168dda1dc18abc28520aa49e147df1c21687dc1f/.github/PULL_REQUEST_TEMPLATE.md) and has no
   such checkbox.
 - Repository state when ported: the mirrors `HasType`, `Value` and `SurfaceStep` are in
   `proofs/K7PL/Proof.lean`; `rewrites_preserve_machine_typing` in
