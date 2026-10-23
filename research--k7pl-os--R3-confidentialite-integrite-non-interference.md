@@ -32,15 +32,15 @@ Un grade, même porteur d'un niveau ou d'une précision, ne constitue pas par lu
 
 Sources de la révision de base :
 
-- [C1 — Postulats](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/spec/Spec/C1/Postulats.lean)
-- [C2 — Adjonctions et enrichissement](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/spec/Spec/C2/AdjonctionsEtEnrichissement.lean)
-- [C2 — Six schémas de métathéorie](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/spec/Spec/C2/SixSchemasDeMetatheorie.lean)
-- [C3 — Système gradué](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/spec/Spec/C3/LeSystemeGradue.lean)
-- [C3 — Règles de typage](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/spec/Spec/C3/ReglesDeTypage.lean)
-- [C4 — Modèles de mémoire](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/spec/Spec/C4/ModelesDeMemoire.lean)
-- [C4 — Échelle du système](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/spec/Spec/C4/EchelleDuSysteme.lean)
-- [Modèle abstrait de capacité](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/src/K7pl/MemoryCapability.lean)
-- [Arithmétique des intervalles](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/src/K7pl/MemoryRange.lean)
+- [C1 — Postulats](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/spec/Spec/C1/Postulats.lean)
+- [C2 — Adjonctions et enrichissement](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/spec/Spec/C2/AdjonctionsEtEnrichissement.lean)
+- [C2 — Six schémas de métathéorie](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/spec/Spec/C2/SixSchemasDeMetatheorie.lean)
+- [C3 — Système gradué](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/spec/Spec/C3/LeSystemeGradue.lean)
+- [C3 — Règles de typage](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/spec/Spec/C3/ReglesDeTypage.lean)
+- [C4 — Modèles de mémoire](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/spec/Spec/C4/ModelesDeMemoire.lean)
+- [C4 — Échelle du système](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/spec/Spec/C4/EchelleDuSysteme.lean)
+- [Modèle abstrait de capacité](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/src/K7pl/MemoryCapability.lean)
+- [Arithmétique des intervalles](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/src/K7pl/MemoryRange.lean)
 - [Cas d'assurance scientifique](ASSURANCE)
 
 Il s'agit d'une lecture documentaire et statique, non d'une revue exhaustive de tous les fichiers ni d'une exécution de tests ou de preuves. Les états `under-review` et `proofsketch` du manuscrit ne sont pas assimilés à des théorèmes Lean vérifiés. L'absence d'un objet dans le périmètre consulté ne prouve pas qu'aucun travail connexe n'existe ailleurs.

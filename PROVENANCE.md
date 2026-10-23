@@ -13,7 +13,7 @@ The migration preserves three distinct things: source provenance, current docume
 
 ## Current ownership
 
-The normative specification is maintained under `spec/`. Current project documentation is under `docs/`. Frozen source artefacts are under [`docs/archives/`](https://github.com/AntheaLiles/k7pl/tree/81bd04b2bd39c0e91d119d6b7a014931517d4db4/docs/archives). Historical project records are under [`docs/history/`](history--README). Active review evidence is under [`docs/peer-review/`](peer-review--README), and active research, method, bibliography, migration, security, and tracking material has a dedicated directory.
+The normative specification is maintained under `spec/`. Current project documentation is under `docs/`. Frozen source artefacts are under [`docs/archives/`](https://github.com/AntheaLiles/k7pl/tree/f2f3df2a8598a16fdb7899b42c641e3c57665a09/docs/archives). Historical project records are under [`docs/history/`](history--README). Active review evidence is under [`docs/peer-review/`](peer-review--README), and active research, method, bibliography, migration, security, and tracking material has a dedicated directory.
 
 The selected bibliography is maintained at [`docs/bibliography/references.json`](assets/bibliography/references.json). It is the machine-readable source for the generated `tools/SpecBib.lean` module.
 

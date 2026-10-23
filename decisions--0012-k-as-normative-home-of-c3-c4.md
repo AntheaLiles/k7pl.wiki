@@ -70,7 +70,7 @@ None yet. The work is tracked in workstream N of
 ## Open questions
 
 - **Mandate scope:** the specification rules require an explicit request for every normative
-  change of `spec/` ([`.claude/rules/specification.md`](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/.claude/rules/specification.md)).
+  change of `spec/` ([`.claude/rules/specification.md`](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/.claude/rules/specification.md)).
   Whether this decision is that request for the whole rewriting of C3/C4 in K, or each rewriting
   needs its own request, is not stated by the owner.
 - **Second Lean home:** whether `Spec.C3.EffectiveKernel` remains once K defines the core grammar
