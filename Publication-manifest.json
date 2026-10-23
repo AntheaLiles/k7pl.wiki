@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "repository": "AntheaLiles/k7pl",
-  "source_ref": "f2f3df2a8598a16fdb7899b42c641e3c57665a09",
-  "source_commit_url": "https://github.com/AntheaLiles/k7pl/commit/f2f3df2a8598a16fdb7899b42c641e3c57665a09",
+  "source_ref": "b1739dc6c85ff5cc33cc4c747a4dbb9a9b815094",
+  "source_commit_url": "https://github.com/AntheaLiles/k7pl/commit/b1739dc6c85ff5cc33cc4c747a4dbb9a9b815094",
   "source_directory": "docs/",
   "excluded_paths": [
     "docs/archives/**"
   ],
-  "page_count": 266,
-  "resource_count": 3,
+  "page_count": 267,
+  "resource_count": 6,
   "generated_files": [
     "K7PL--Index--bibliography.md",
     "K7PL--Index--decisions.md",
@@ -34,14 +34,14 @@
       "target": "ARCHITECTURE.md",
       "kind": "page",
       "source_sha256": "e222c5cae44a3ba6ff59f6a08795228a5b6311e46716ca0999f4dc3c0b5aeb40",
-      "published_sha256": "c73e8d19307e4c2f7d6c406337cd3d7b8fa0e2a77ba051e9aad4ecb8cf01b8f3"
+      "published_sha256": "62ce0188963501535e8a03229674de1d2ff57518eab2f916a113d46bfd7b6f2f"
     },
     {
       "source": "docs/ASSURANCE.md",
       "target": "ASSURANCE.md",
       "kind": "page",
       "source_sha256": "570206c61b9e4888c0a0cb45a963be23477f9072456679cd87c2e5f9f99d3640",
-      "published_sha256": "b70994aac871742aa521f1b98fb9dddba7d7d9f31d0aa869ff6b921e0763c6ad"
+      "published_sha256": "2a7e11a18791d52538bcd2da0783d70c06398c695218c075bd8a82ebb29bdee3"
     },
     {
       "source": "docs/bibliography/a-ajouter-collection.md",
@@ -118,7 +118,7 @@
       "target": "decisions--0002-one-concept-one-home.md",
       "kind": "page",
       "source_sha256": "ef997783fa19430a7f8cfc597951a954661ddc7e292d17e58d21cbb363510644",
-      "published_sha256": "227f8b976568b50e248ba578fb96b58eedd3b32d1e1a6aef13978e5df2f9f834"
+      "published_sha256": "ba0991200129c8d129bfc0f6281382d3e9875a691159a3252814b858533a921c"
     },
     {
       "source": "docs/decisions/0003-k-blocks-in-verso-and-extraction.md",
@@ -139,14 +139,14 @@
       "target": "decisions--0005-executable-axiom-policy.md",
       "kind": "page",
       "source_sha256": "a49599c7629e796c787830c871194fb0e04a2c6f1ae87592edeba0d1f77a848a",
-      "published_sha256": "0e610638cc8afeb67ac963758f46eb024b9c11ab1afb6503d71827cea2a1343c"
+      "published_sha256": "1f42c226ae119f942f24f162bbd9100a51ee38e9b8d4210794476ce997a90c90"
     },
     {
       "source": "docs/decisions/0006-klean-as-audited-translator.md",
       "target": "decisions--0006-klean-as-audited-translator.md",
       "kind": "page",
       "source_sha256": "3a31086cbb2cac406f3a9f172e9011dd959ff1bf8caf2223fddfdd87098dfeda",
-      "published_sha256": "f052b4189975079dd3642f0c7f24189f8d45f6c25dc5190e1ea6a94ad5a10f38"
+      "published_sha256": "02c176587711253e1245deb7b1bd07b946a28faafbd31d6d0f12afd26a2d432a"
     },
     {
       "source": "docs/decisions/0007-computed-assurance-statuses.md",
@@ -181,14 +181,14 @@
       "target": "decisions--0011-decision-records-roles-and-workstream-n.md",
       "kind": "page",
       "source_sha256": "0305592ef8f707ec79e7f9afb95a097069cd1c3b041209586d83cc5f4d3924ef",
-      "published_sha256": "632c1470762e2cbb42119833a09b4701208bc3f6f0e49fa2e61a8ae1a0fcf32f"
+      "published_sha256": "e158f891e8cb3a291a7402828cbd06a7d25b2728bcd556a4bd5aead553d35400"
     },
     {
       "source": "docs/decisions/0012-k-as-normative-home-of-c3-c4.md",
       "target": "decisions--0012-k-as-normative-home-of-c3-c4.md",
       "kind": "page",
       "source_sha256": "860d0e3b3bc4fe590a8c3703baf4df109990d08ffa70205f0496a357927bec8c",
-      "published_sha256": "70a75e66786eb2931d148a77e054cebd3d275172a592e9cc8ed9d8e4312f9514"
+      "published_sha256": "24bdcdd4b8ea2bf79c54bd57bd8240b3497d654d1d76ff392bb415fea59d5f95"
     },
     {
       "source": "docs/decisions/README.md",
@@ -503,7 +503,7 @@
       "target": "history--2026-10-07-dashboard-fr.md",
       "kind": "page",
       "source_sha256": "0d3eff00e5b46bf6a241b31cd52bb1cc1a329372b25d93aadf9ceb187599ce31",
-      "published_sha256": "308d24954ec329d53026e42487fded9d92bc79c9be41b4558af1954b2cdae4f3"
+      "published_sha256": "e8b82c4767836b4637d9293f75c30985d2b54bdc7a876390fd51af599820202e"
     },
     {
       "source": "docs/history/2026-10-07-pr-02-21-grade-architecture.md",
@@ -874,7 +874,7 @@
       "target": "history--2026-10-22-figure-sheets-closure.md",
       "kind": "page",
       "source_sha256": "a4b337bf13e3c68b099c3622c4dcb76afe01f76b1967f356148cbff58df169ed",
-      "published_sha256": "f3f021816d60f5e6ee884ee5679d7fc8f0ae2baad39dad62be6b0f8c3baae16f"
+      "published_sha256": "0e8acf06c33622c62a7ae9d95507f5df4a8c1afefbd351f4fbfc140fd2cb9fd7"
     },
     {
       "source": "docs/history/correspondance-theoremes-org.md",
@@ -902,7 +902,7 @@
       "target": "METHOD.md",
       "kind": "page",
       "source_sha256": "650712214b701713f74cdb97cd13a6bb8b81de1ec13e0c3f868d0b063ccaa138",
-      "published_sha256": "45d7dc00c71c56be9f0d9c492606f425ba570020000616186dc108edcc4f5788"
+      "published_sha256": "20c45d142a725287099d2efb846da04cacd73faee8cfb072a5d9cf95dd582940"
     },
     {
       "source": "docs/method/charte-redaction.md",
@@ -944,7 +944,7 @@
       "target": "migration--L1-ANNEXES-EXTRACTION.md",
       "kind": "page",
       "source_sha256": "00f7511e227263c6d3e91482ea07096e400d61a1d9be0fff67d72983546ac35d",
-      "published_sha256": "6cd63c86713dee65ea10cb8f52bc90b6587f54336434ee3443e7fe1e4bbab213"
+      "published_sha256": "e0f37e5555f30f676a5fb2bfa1446ed09919e69bb877ab8d8ec6a16f8f4ed6f0"
     },
     {
       "source": "docs/migration/L1-C-ARCHIVE-FINDINGS-INSTRUCTION-2026-10-14.md",
@@ -965,7 +965,7 @@
       "target": "migration--L1-C-GATE-INDEPENDENT-EXIT-AUDIT-2026-10-11.md",
       "kind": "page",
       "source_sha256": "01702ff72fb352164c62d4e43a905220849566711c37f6a7b722b11dfeea5f73",
-      "published_sha256": "1c00737f45a48446139badc0874b33ee552f5884723847c978e81e39720735ee"
+      "published_sha256": "ef77c0732efa4068d4c8058a2c5376d9ee97f44ea5f6b1ae4cb77d682783b6d4"
     },
     {
       "source": "docs/migration/L1-C-GATE-REVALIDATION-2026-10-12.md",
@@ -986,7 +986,7 @@
       "target": "migration--L1-C01-C02-TYPED-INTERFACE-AUDIT-2026-10-11.md",
       "kind": "page",
       "source_sha256": "b7e845f9beefd60a1c6562b5faf329a7b9162501811de9a2e83624e436b71179",
-      "published_sha256": "475d1dae94be364bbed23e94870a61ad6459556bd74cf45c7849f17b3fdc7f75"
+      "published_sha256": "e53bf1d30f0121c879d5460e3880c04bbb4ce3ff4fd24aea377d1439bba492a4"
     },
     {
       "source": "docs/migration/L1-C01-INTERFACE-RATIFICATION-2026-10-11.md",
@@ -1000,7 +1000,7 @@
       "target": "migration--L1-C03-CONVERSION-LAWS-AUDIT-2026-10-11.md",
       "kind": "page",
       "source_sha256": "3a2caa47bb585e3aaecc886a18b90d7ace8f029cc6340f4ad6ad99e8d3d260b5",
-      "published_sha256": "f48b14bbc9292fc83ae267da91d028d4b6d2d4aa707b9951b3ca82c39ebb34ee"
+      "published_sha256": "b3b21c751bfc8de8acaee673ed083fe79ea3208e5619f3b7ca1670a7792efbc1"
     },
     {
       "source": "docs/migration/L1-C04-WHEN-RESOURCE-CONTRACT-2026-10-11.md",
@@ -1014,7 +1014,7 @@
       "target": "migration--L1-C05-COST-AGGREGATORS-AUDIT-2026-10-11.md",
       "kind": "page",
       "source_sha256": "5a07e6f2c91e896f9f70c0840c14ce0fdb8bd11256cf5e88502882be1e62fdc5",
-      "published_sha256": "4d0b979da5ba436b6bcccc9b0d5143db6dbf60d866fed1b6b9bdcf61d13f0fb6"
+      "published_sha256": "38fac2b5921c61d85d1b12279c65a76537dedff1f338f7f8ca134db5449c951a"
     },
     {
       "source": "docs/migration/L1-C06-SUBSTITUTION-AUDIT-2026-10-11.md",
@@ -1119,7 +1119,7 @@
       "target": "migration--L1-REL-MODE-OPPORTUNITIES-2026-10-11.md",
       "kind": "page",
       "source_sha256": "aa6d8dd58c98852bdba81d321e4a0b5873b1475468d1a93a09e53cfdcd2ee71e",
-      "published_sha256": "f93da866b1a67a384b79f47cf2d45b772a8893a137e3d92d5ecacf3872a963ec"
+      "published_sha256": "65d42edfbcfedaaf1fe3936b801c01bf5eec4b54580b7ea71ddc95ad3ad0fd39"
     },
     {
       "source": "docs/migration/L1-STAGE-C-EVIDENCE-DOSSIER-2026-10-11.md",
@@ -1287,28 +1287,28 @@
       "target": "peer-review--README.md",
       "kind": "page",
       "source_sha256": "efd80fc9b1c72e21edb440797e092d31eb51bd60889fcaef8f9400b4527570ad",
-      "published_sha256": "dde1ae0e9f6e828fae8de00512952e9c66713ff45eb150ba2de8feed5b558c34"
+      "published_sha256": "edd002a44422783be81dbd8f6376bb498dd3fb0b7580e024347ba52e4c2c43bb"
     },
     {
       "source": "docs/PROVENANCE.md",
       "target": "PROVENANCE.md",
       "kind": "page",
       "source_sha256": "c8f30b92d444fa98b8e995a7c899dbf3f62357caf7ef4f9ff4cbdf6b4d884da9",
-      "published_sha256": "617ae8aa6c927a1d37084b2c8844a0588e5d38a7b32eae6cb5302d56f8cf78c7"
+      "published_sha256": "6c4c9bf55ff7ac00803f19309c657e9b492829f9c7ff9f820ab163d42d2c477b"
     },
     {
       "source": "docs/README.md",
       "target": "Home.md",
       "kind": "page",
       "source_sha256": "ea8373e6abf3e22f7f71afc23f20f9040ce6f9413d2b126493676e55230d645d",
-      "published_sha256": "cbcba3769cb43b9de1676d17d140c73b5f83b4c44c184bc923a1d886b9389a95"
+      "published_sha256": "78a26965e2314ece4177bcb4a532bde87925e981822ab42a3566c00e4a15fa19"
     },
     {
       "source": "docs/RESEARCH.md",
       "target": "RESEARCH.md",
       "kind": "page",
       "source_sha256": "e9cc40f11596e9441554cda0ee2e69390855d57a796676d6655283c0c6312652",
-      "published_sha256": "77ddd314c50f41b3387b775fb9855e72f2ddc155602703e86b17b58d06417861"
+      "published_sha256": "952643320baa45e22630c14efd41a89c277626659dec1d922b8f2fb34359ad16"
     },
     {
       "source": "docs/research/2026-09-08-analyse-b-approfondie.md",
@@ -1343,7 +1343,7 @@
       "target": "research--2026-10-06-study-spawn-time-thread.md",
       "kind": "page",
       "source_sha256": "38314e928a583af4c4658bc17aa3718c89627e24b62db2e05c951d4ce8042b25",
-      "published_sha256": "f95c67744960ca13d174d5b89030c67b81edd58047fe5786f40d4ba431621260"
+      "published_sha256": "b6fb4d602c266bcf74a126b2544dc22e37feac5b700626ed756a1cb123c81ccc"
     },
     {
       "source": "docs/research/ancienne-annexe-e-preambule.md",
@@ -1395,11 +1395,39 @@
       "published_sha256": "5e371cd0471fe3ed8e7eadabb81cec2c1f90e5cbd0842dcf2fc234a97c7be712"
     },
     {
+      "source": "docs/research/k7pl-os/models/R9-CancelRace-Test-Vector.md",
+      "target": "research--k7pl-os--models--R9-CancelRace-Test-Vector.md",
+      "kind": "page",
+      "source_sha256": "99deac2ce5a5b93ffd2c9072cc6de50335fcbcdb00a7f7ed86e284791100cd2b",
+      "published_sha256": "b3c19259b849694fc029b7774aa7dcf64290d341d5f773753b4687b1d13dbac5"
+    },
+    {
+      "source": "docs/research/k7pl-os/models/R9-NaiveCancelClaim.cfg",
+      "target": "assets/research/k7pl-os/models/R9-NaiveCancelClaim.cfg",
+      "kind": "resource",
+      "source_sha256": "9a35325fe26d46ad0efa4744414f509dab36aff0108d5cdb2391c190daabc1e9",
+      "published_sha256": "9a35325fe26d46ad0efa4744414f509dab36aff0108d5cdb2391c190daabc1e9"
+    },
+    {
+      "source": "docs/research/k7pl-os/models/R9ActorCancellation.cfg",
+      "target": "assets/research/k7pl-os/models/R9ActorCancellation.cfg",
+      "kind": "resource",
+      "source_sha256": "3e6e668e8a3ce64e1dd1ec46f61b58e75522493aaf58ace4266511355dd7e7d5",
+      "published_sha256": "3e6e668e8a3ce64e1dd1ec46f61b58e75522493aaf58ace4266511355dd7e7d5"
+    },
+    {
+      "source": "docs/research/k7pl-os/models/R9ActorCancellation.tla",
+      "target": "assets/research/k7pl-os/models/R9ActorCancellation.tla",
+      "kind": "resource",
+      "source_sha256": "26ca0b15bd1682ec2c8938d809a4813aea278714e6b7fc0f739da4e4f7020e74",
+      "published_sha256": "26ca0b15bd1682ec2c8938d809a4813aea278714e6b7fc0f739da4e4f7020e74"
+    },
+    {
       "source": "docs/research/k7pl-os/R0-modele-menace-matrice-assurance.md",
       "target": "research--k7pl-os--R0-modele-menace-matrice-assurance.md",
       "kind": "page",
       "source_sha256": "252144d46e8c12b141c2cef192320c27fc4c5bfc139349a2ef2001f88944433f",
-      "published_sha256": "7732d8272a8b6a27453e05480bcc5f615a8536f65788268edd4919be76451981"
+      "published_sha256": "63422f9cf6341e504dbe05bc006ae9d5e86ff51774846fad71a193ecf97576f3"
     },
     {
       "source": "docs/research/k7pl-os/R0-threat-model-assurance-matrix.md",
@@ -1420,14 +1448,14 @@
       "target": "research--k7pl-os--R1-autorite-capacites-revocation-FFI.md",
       "kind": "page",
       "source_sha256": "2d5b6c10788abba28f4e02b94a8ad7b2698c4e3087284835b7dc48bd4e300374",
-      "published_sha256": "d3d9a6b5f0be00cb9a3ed4b25bd52787a464b3f9d96294b810a5975656950dcb"
+      "published_sha256": "c6e9784ecef091e5372bbf4453cde00850fe1936c22134fa226fcfda7261fe5b"
     },
     {
       "source": "docs/research/k7pl-os/R2-compilation-surete-source-binaire.md",
       "target": "research--k7pl-os--R2-compilation-surete-source-binaire.md",
       "kind": "page",
       "source_sha256": "a34cec338ff5dfd02f8a9a13772ea06f3f13f78b8082220b1407ac872b94262d",
-      "published_sha256": "1e3739b2a929439a5a49998860dfaed0e42bd108951221af7db37e886a19decc"
+      "published_sha256": "e3fd0a18c51d370ebfcb29df6ffadf3744f65cd20db3a4728bdf8a48d64ed626"
     },
     {
       "source": "docs/research/k7pl-os/R2-source-to-binary-correctness.md",
@@ -1441,35 +1469,35 @@
       "target": "research--k7pl-os--R3-confidentialite-integrite-non-interference.md",
       "kind": "page",
       "source_sha256": "1e4fa16f46e006bdbb14848737055de8dcf3a8c45d3a0b166995566f96c48494",
-      "published_sha256": "5c4136711de0ca2ceacedb2892cdbfae2647bf302c6c99568658406e8d4ecce2"
+      "published_sha256": "f5a99ba4bb25cfb1cbf7a58ddea5c2821f21c1b6fea5e92d3f37bed81a8b713b"
     },
     {
       "source": "docs/research/k7pl-os/R4-concurrence-protocoles-vivacite-annulation.md",
       "target": "research--k7pl-os--R4-concurrence-protocoles-vivacite-annulation.md",
       "kind": "page",
       "source_sha256": "084de1c3245b49d47639e71f075c9537e6a2bb2b0a240c1d0fbe469296a60f83",
-      "published_sha256": "df348879033bde06a63ae09d8d160db45c6b43680928ddeb74277619688ad583"
+      "published_sha256": "cea80f9d9168d1b922a8f4105a012fc5d65680dd786aa83859f4eca9a13f2949"
     },
     {
       "source": "docs/research/k7pl-os/R5-memoire-emprunt-aliasing-logique-separation.md",
       "target": "research--k7pl-os--R5-memoire-emprunt-aliasing-logique-separation.md",
       "kind": "page",
       "source_sha256": "6dced8dd6f3180ac32247ce7e940eab926f487d8d7e0fb7c123c38b2ec55da95",
-      "published_sha256": "5e0bd27bd38d5c903a603c301a3e12a06366358c6d1ba9c231508e5d926f8d67"
+      "published_sha256": "5cc6776566df3445a00c48abf8b50ec0de31fb866eddfb208d847fc8273288bc"
     },
     {
       "source": "docs/research/k7pl-os/R6-grades-budgets-WCET-temps-reel.md",
       "target": "research--k7pl-os--R6-grades-budgets-WCET-temps-reel.md",
       "kind": "page",
       "source_sha256": "aa9a11d66c046614caff59f6b577c2de34127eb8661410bf37c9959c6a40f0af",
-      "published_sha256": "8963637acef489faa030a5e47acb90b9c1db40a437ad950fc29b85ab2755cc0a"
+      "published_sha256": "fd48107124b641f80c365fdd909f5ee76fcaf18044c1f96cba1f2ce21cfba9cc"
     },
     {
       "source": "docs/research/k7pl-os/R7-pannes-ressources-lineaires-persistance.md",
       "target": "research--k7pl-os--R7-pannes-ressources-lineaires-persistance.md",
       "kind": "page",
       "source_sha256": "8916f8694bdab926ed840feb0f68bb8392638ce47ffb5f59fa2adb1882a3ba85",
-      "published_sha256": "d4b2bd54345ac2c691afaa7f58f7422d42a519f9045447a0f4897aef9c8a077f"
+      "published_sha256": "cd2726e51187947d285b3ffc3971c44bca630101ac183061d0ab081b46a74ddc"
     },
     {
       "source": "docs/research/k7pl-os/R8-comparaison-systemes-exploitation.md",
@@ -1482,15 +1510,15 @@
       "source": "docs/research/k7pl-os/R9-model-checking-contre-exemples-tracabilite.md",
       "target": "research--k7pl-os--R9-model-checking-contre-exemples-tracabilite.md",
       "kind": "page",
-      "source_sha256": "c81462e38a3aa00962e23a8e9da480df349f9014864ad079814f1ef7df9336ee",
-      "published_sha256": "3f6884c405e7828d530fb60c0dd5686af69db057c4211a6ec3f685d50030e2d3"
+      "source_sha256": "a7dd0b682efbccdd504c73f8f9e7f45d4102297b627691895a14f149e6c9ad33",
+      "published_sha256": "8ab89cfaf80bf0bfd2e0bba43bbc935a4ebc64edd1d8cc04c6cdd9257b75db84"
     },
     {
       "source": "docs/research/k7pl-os/README.md",
       "target": "research--k7pl-os--README.md",
       "kind": "page",
-      "source_sha256": "08ad590d6a9cdc6b0545902a0430bd031e579d752ddc47613fb463afa88b3b1f",
-      "published_sha256": "cd90a37f48532053bc79b97c4e0bca7c12e40ee7055e48737f7fe57ab19f96a2"
+      "source_sha256": "ececff539519cb6dcb3795ac67cb445e5bdf9e751acc950c1f38b0a8f56585ea",
+      "published_sha256": "74c5f014a52daf628a1d60c41d9b34376162219b509316b24dd64c96d6e1f245"
     },
     {
       "source": "docs/research/LEAN-COMPLIANCE-ASSURANCE.md",
@@ -1609,7 +1637,7 @@
       "target": "security--GOVERNANCE.md",
       "kind": "page",
       "source_sha256": "52a39019b64b2d2b29bfdb78210a6c59eb8d0f887105c5496a609c1f3bac2538",
-      "published_sha256": "6542576ab630ec9e3479c4698ab1e80fa0d9c53097b1b0a84ad2a73ae44b4eaf"
+      "published_sha256": "b4d942c559cebd9d2c4cc2c11c5504dde403d238da57e1d0029821b45c23ff3c"
     },
     {
       "source": "docs/security/IMPLEMENTATION-STATUS.md",
@@ -1644,14 +1672,14 @@
       "target": "security--README.md",
       "kind": "page",
       "source_sha256": "2f3e2922a5065f7baa5d8dec7ae105d557ccfc5f8065aa2dad50fba1ed9cf978",
-      "published_sha256": "eea7338783cd44f4238887a0b41c7a2741763a0de52f61568a697e3cb1976efc"
+      "published_sha256": "9987750c39a5356fc0de87856570b60c8823c2330af5e2979ced3ffe1c26ad31"
     },
     {
       "source": "docs/security/SECRETS-POLICY.md",
       "target": "security--SECRETS-POLICY.md",
       "kind": "page",
       "source_sha256": "c0ea4852c8aa4a3b06c3df422da3fc636a4bc8ac3c3ef7b8ca33d1baa6eea251",
-      "published_sha256": "d32dccfb3028044e7a1c19cc064b74ff457117a2f43600d998c08f19f7c57270"
+      "published_sha256": "d6775e52525c731129d7257ead6fde089cac1a891750b191af607fba5b20eaeb"
     },
     {
       "source": "docs/security/THREAT-MODEL.md",
@@ -1763,7 +1791,7 @@
       "target": "STATUS.md",
       "kind": "page",
       "source_sha256": "3ac4310c994636688cfab3a2036a2040bf39dc3a8db9c95ec811451673e96467",
-      "published_sha256": "6fce8e03a75cf0de3dd106c370cc183ea5230c6f19625ad9ff2dd7d34c66b255"
+      "published_sha256": "10a3f800a8e7f5e33a28303032bdd66f88acec770ea5689e9da7978433a8a7ff"
     },
     {
       "source": "docs/tracking/BRANCHES-STATUS.md",
@@ -1826,14 +1854,14 @@
       "target": "tracking--INTERACTIVE-EXPLORATION-INVENTORY.md",
       "kind": "page",
       "source_sha256": "f80a3dbfb2b771dff72bea73f1beba7be1bbd0841f5b9018522965c74af78736",
-      "published_sha256": "55656ceb0743c7f41ddc43766c07e01d63f073683a30d19db28cc80f8491d445"
+      "published_sha256": "27ddf4264665cdf2875f75ba0e25761d7e716961e00b0c5fd985f37ea96e55e9"
     },
     {
       "source": "docs/tracking/INTERACTIVE-EXPLORATION-PLAN.md",
       "target": "tracking--INTERACTIVE-EXPLORATION-PLAN.md",
       "kind": "page",
       "source_sha256": "b3d0786e253e79540cd7b9396c13b3de891cc8430bf3971ef2f07e4858f4664d",
-      "published_sha256": "325feab6b4e26cd081d635dadbdafbe9055f03635290cc1f2c2cb1c0c387feab"
+      "published_sha256": "4f2416badc46180b267226ef0fcd02a60f96f3e95794c4d4c7f79dbe0552775a"
     },
     {
       "source": "docs/tracking/INTERACTIVE-EXPLORATION.md",
@@ -1847,7 +1875,7 @@
       "target": "tracking--LANGUAGE-MIGRATION.md",
       "kind": "page",
       "source_sha256": "0efe0c2b4e95dc90c0ec5adbbee01674cb964cadb13b70ca087201ece773ba02",
-      "published_sha256": "8c36e181f6e6a389db3460468a841cfd9b7c06a275126a6c219358d10d42a5c0"
+      "published_sha256": "5c440aee8ce34283f5d79763b2fe58c137b0c0e3cc63f441f7383a519ec2ed16"
     },
     {
       "source": "docs/tracking/LEAN-STATEMENT-MIGRATION.md",
@@ -1861,14 +1889,14 @@
       "target": "tracking--NAVIGATION-PROTOTYPE.md",
       "kind": "page",
       "source_sha256": "cd9640bf92f3285536a5d7fd00e112d86499b61aa9f646c6093cf39a3d5c58d0",
-      "published_sha256": "74be232603c89b263287e1bff7ba9a4791f9a5d13cc7c2ca128ea566a2929380"
+      "published_sha256": "b8b7a4fa54e51da8463f48e4bf0534d6398188348179e5072664ed1616845dda"
     },
     {
       "source": "docs/tracking/NAVIGATION-SEMANTIC-MODEL.md",
       "target": "tracking--NAVIGATION-SEMANTIC-MODEL.md",
       "kind": "page",
       "source_sha256": "1853aa84b6e1314dd588a6793a4a1ae9feb6ff7eb0362a3eeb124c90d84f9b2e",
-      "published_sha256": "2a0a49dac9fbc065ca81d9a62c6b9333d5230cc85acbb778a34bd5ebaaeeb634"
+      "published_sha256": "d4cc2bac5cdc1c32bf882fbd9c2dc704fe7915bda55bae0c247af47ea2cb120c"
     },
     {
       "source": "docs/tracking/primitives.md",

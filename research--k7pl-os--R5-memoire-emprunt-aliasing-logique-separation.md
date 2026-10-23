@@ -20,7 +20,7 @@ Comparaison raisonnée avec RustBelt/Iris ; invariants pour allocation, slice, p
 
 ## Sources
 
-[Modèles mémoire C4](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/spec/Spec/C4/ModelesDeMemoire.lean), [invariant capacité](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/src/K7pl/MemoryCapability.lean), [intervalles](https://github.com/AntheaLiles/k7pl/blob/f2f3df2a8598a16fdb7899b42c641e3c57665a09/src/K7pl/MemoryRange.lean), [RustBelt](https://plv.mpi-sws.org/rustbelt/), [Iris](https://iris-project.org/).
+[Modèles mémoire C4](https://github.com/AntheaLiles/k7pl/blob/b1739dc6c85ff5cc33cc4c747a4dbb9a9b815094/spec/Spec/C4/ModelesDeMemoire.lean), [invariant capacité](https://github.com/AntheaLiles/k7pl/blob/b1739dc6c85ff5cc33cc4c747a4dbb9a9b815094/src/K7pl/MemoryCapability.lean), [intervalles](https://github.com/AntheaLiles/k7pl/blob/b1739dc6c85ff5cc33cc4c747a4dbb9a9b815094/src/K7pl/MemoryRange.lean), [RustBelt](https://plv.mpi-sws.org/rustbelt/), [Iris](https://iris-project.org/).
 
 ## Critère de sortie
 

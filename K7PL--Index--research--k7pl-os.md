@@ -2,6 +2,7 @@
 
 Generated from the canonical K7PL docs/ tree.
 
+- [R9 — Vecteur de test : course entre annulation et commit](research--k7pl-os--models--R9-CancelRace-Test-Vector) (research/k7pl-os/models/R9-CancelRace-Test-Vector.md)
 - [R0 — Modèle de menace et matrice d’assurance (P0)](research--k7pl-os--R0-modele-menace-matrice-assurance) (research/k7pl-os/R0-modele-menace-matrice-assurance.md)
 - [R0 — Threat Model and Assurance Matrix](research--k7pl-os--R0-threat-model-assurance-matrix) (research/k7pl-os/R0-threat-model-assurance-matrix.md)
 - [R1 — Authority, Capabilities, Revocation, and FFI Boundaries](research--k7pl-os--R1-authority-capabilities-ffi-boundaries) (research/k7pl-os/R1-authority-capabilities-ffi-boundaries.md)
@@ -14,5 +15,5 @@ Generated from the canonical K7PL docs/ tree.
 - [R6 — Grades, budgets, WCET et temps réel (P3)](research--k7pl-os--R6-grades-budgets-WCET-temps-reel) (research/k7pl-os/R6-grades-budgets-WCET-temps-reel.md)
 - [R7 — Pannes, ressources linéaires et persistance (P3)](research--k7pl-os--R7-pannes-ressources-lineaires-persistance) (research/k7pl-os/R7-pannes-ressources-lineaires-persistance.md)
 - [R8 — Comparaison d’OS et d’architectures voisines](research--k7pl-os--R8-comparaison-systemes-exploitation) (research/k7pl-os/R8-comparaison-systemes-exploitation.md)
-- [R9 — Model checking, contre-exemples et traçabilité (P3, transversal)](research--k7pl-os--R9-model-checking-contre-exemples-tracabilite) (research/k7pl-os/R9-model-checking-contre-exemples-tracabilite.md)
+- [R9 — Model checking, contre-exemples et traçabilité](research--k7pl-os--R9-model-checking-contre-exemples-tracabilite) (research/k7pl-os/R9-model-checking-contre-exemples-tracabilite.md)
 - [Dossiers de recherche — K7PL et conception d’un OS](research--k7pl-os--README) (research/k7pl-os/README.md)
