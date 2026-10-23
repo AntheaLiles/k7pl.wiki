@@ -11,7 +11,7 @@ Dix dossiers autonomes (R0–R9) cadrent les recherches nécessaires pour évalu
 | [R4](research--k7pl-os--R4-concurrence-protocoles-vivacite-annulation) | Protocoles, vivacité et annulation | P2 |
 | [R5](research--k7pl-os--R5-memoire-emprunt-aliasing-logique-separation) | Permissions mémoire et logique de séparation | P2 |
 | [R6](research--k7pl-os--R6-grades-budgets-WCET-temps-reel) | Grades, budgets et WCET — rapport exécuté | P3 |
-| [R7](research--k7pl-os--R7-pannes-ressources-lineaires-persistance) | Pannes, ressources linéaires et persistance | P3 |
+| [R7](research--k7pl-os--R7-pannes-ressources-lineaires-persistance) | Pannes, ressources linéaires et persistance — rapport exécuté | P3 |
 | [R8](research--k7pl-os--R8-comparaison-systemes-exploitation) | Comparaison d’OS et d’architectures voisines | P2, parallèle |
 | [R9](research--k7pl-os--R9-model-checking-contre-exemples-tracabilite) | Model checking et traçabilité | P3, transversal |
 
@@ -45,3 +45,8 @@ Chaque rapport doit présenter sources primaires, date/version, hypothèses, ré
 ## Executed report — R6
 
 - [R6 — Grades, budgets, WCET and real-time constraints](research--k7pl-os--R6-grades-budgets-WCET-temps-reel): audit of the Lean budget model, cost semantics, compilation-to-binary obligations, WCET analysis, scheduling feasibility, and adversarial cases. Non-normative; no end-to-end timing guarantee is claimed.
+
+
+## Executed report — R7
+
+- [R7 — Crashes, linear resources and persistence](research--k7pl-os--R7-pannes-ressources-lineaires-persistance): audit of actor replay, durable logs/checkpoints, resource recovery, external side effects, crash consistency, and fault-injection scenarios. Non-normative; no end-to-end crash-recovery guarantee is claimed.

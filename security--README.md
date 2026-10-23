@@ -39,7 +39,7 @@ listed below are still written in French.
 | [`OPENSSF-AUDIT.md`](security--OPENSSF-AUDIT) | consolidated gap matrix of the six audits |
 | [`BADGE-AUTOMATION.md`](security--BADGE-AUTOMATION) | verified BadgeApp state, analysis of the proposals and cautious synchronisation rule |
 | [`BADGE-CONFORMANCE-MATRIX.md`](security--BADGE-CONFORMANCE-MATRIX) | criterion-by-criterion conformance matrix and dated evidential states |
-| [`scripts/ci/check_badge_proposals.py`](https://github.com/AntheaLiles/k7pl/blob/fca400806f0a1fdb02d8c1d27abf81870a227790/scripts/ci/check_badge_proposals.py) | local consistency check, proposal-URL generation and read-only detection of upstream drift |
+| [`scripts/ci/check_badge_proposals.py`](https://github.com/AntheaLiles/k7pl/blob/4a5daa42debaa7cd03199bc8e5a99a356bc85ffe/scripts/ci/check_badge_proposals.py) | local consistency check, proposal-URL generation and read-only detection of upstream drift |
 | [`OPENSSF-ROADMAP.md`](security--OPENSSF-ROADMAP) | active register of gaps and actions still open |
 | [`IMPLEMENTATION-STATUS.md`](security--IMPLEMENTATION-STATUS) | what was done, what was not, and the validation actually run |
 | [`DECISIONS-REQUISES.md`](security--DECISIONS-REQUISES) | decisions that belong to the maintainer (D1 to D11) |
@@ -50,7 +50,7 @@ listed below are still written in French.
 | [`SECRETS-POLICY.md`](security--SECRETS-POLICY) | secret-handling rules and administrative checks still required |
 | [`TOOLING-EVALUATION.md`](security--TOOLING-EVALUATION) | prospective evaluation of security tools (OSV-Scanner for Lake dependencies with a separate SBOM, Lean fuzzing and SAST, zizmor for workflows, branch governance), with a dated maturity review (2026-10-16) and observed results (2026-10-17); declares no tool adopted and claims no coverage |
 | [`LEAN-SECURITY-TOOLCHAIN.md`](security--LEAN-SECURITY-TOOLCHAIN) | target architecture and phases of a Lean 4 security-tooling programme (format-independent data model, adapters, SPDX/CycloneDX strategy); the bounded Lake→SPDX 2.3 demonstrator is documented in [`../research/LEAN-COMPLIANCE-ASSURANCE.md`](research--LEAN-COMPLIANCE-ASSURANCE) |
-| [`workstreams/`](https://github.com/AntheaLiles/k7pl/tree/fca400806f0a1fdb02d8c1d27abf81870a227790/docs/security/workstreams) | raw agent reports: audits, changes, validations, final audits |
+| [`workstreams/`](https://github.com/AntheaLiles/k7pl/tree/4a5daa42debaa7cd03199bc8e5a99a356bc85ffe/docs/security/workstreams) | raw agent reports: audits, changes, validations, final audits |
 
 ## Status vocabulary
 
