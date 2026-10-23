@@ -19,6 +19,7 @@
 - [peer-review/pr-01](K7PL--Index--peer-review--pr-01)
 - [peer-review/pr-02](K7PL--Index--peer-review--pr-02)
 - [research](K7PL--Index--research)
+- [research/k7pl-os](K7PL--Index--research--k7pl-os)
 - [security](K7PL--Index--security)
 - [security/workstreams](K7PL--Index--security--workstreams)
 - [tracking](K7PL--Index--tracking)

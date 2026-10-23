@@ -1,0 +1,15 @@
+# Documentation index: research/k7pl-os
+
+Generated from the canonical K7PL docs/ tree.
+
+- [R0 — Modèle de menace et matrice d’assurance (P0)](research--k7pl-os--R0-modele-menace-matrice-assurance) (research/k7pl-os/R0-modele-menace-matrice-assurance.md)
+- [R1 — Autorité, capacités et révocation aux frontières FFI (P1)](research--k7pl-os--R1-autorite-capacites-revocation-FFI) (research/k7pl-os/R1-autorite-capacites-revocation-FFI.md)
+- [R2 — Compilation sûre : source → binaire (P1)](research--k7pl-os--R2-compilation-surete-source-binaire) (research/k7pl-os/R2-compilation-surete-source-binaire.md)
+- [R3 — Confidentialité, intégrité et non-interférence (P1)](research--k7pl-os--R3-confidentialite-integrite-non-interference) (research/k7pl-os/R3-confidentialite-integrite-non-interference.md)
+- [R4 — Concurrence, protocoles, vivacité et annulation (P2)](research--k7pl-os--R4-concurrence-protocoles-vivacite-annulation) (research/k7pl-os/R4-concurrence-protocoles-vivacite-annulation.md)
+- [R5 — Permissions mémoire, emprunt, aliasing et logique de séparation (P2)](research--k7pl-os--R5-memoire-emprunt-aliasing-logique-separation) (research/k7pl-os/R5-memoire-emprunt-aliasing-logique-separation.md)
+- [R6 — Grades, budgets, WCET et temps réel (P3)](research--k7pl-os--R6-grades-budgets-WCET-temps-reel) (research/k7pl-os/R6-grades-budgets-WCET-temps-reel.md)
+- [R7 — Pannes, annulation, ressources linéaires et persistance (P3)](research--k7pl-os--R7-pannes-ressources-lineaires-persistance) (research/k7pl-os/R7-pannes-ressources-lineaires-persistance.md)
+- [R8 — Comparaison d’OS et d’architectures voisines (P2, parallèle)](research--k7pl-os--R8-comparaison-systemes-exploitation) (research/k7pl-os/R8-comparaison-systemes-exploitation.md)
+- [R9 — Model checking, contre-exemples et traçabilité (P3, transversal)](research--k7pl-os--R9-model-checking-contre-exemples-tracabilite) (research/k7pl-os/R9-model-checking-contre-exemples-tracabilite.md)
+- [Dossiers de recherche — K7PL et conception d’un OS](research--k7pl-os--README) (research/k7pl-os/README.md)
