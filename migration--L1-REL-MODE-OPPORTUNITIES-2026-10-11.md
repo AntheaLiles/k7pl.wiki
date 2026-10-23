@@ -94,9 +94,9 @@ Jusqu'à satisfaction de ces critères et décision séparée, `Rel` reste une p
 
 ## 5. Sources vérifiées dans le dépôt
 
-- [C2 — Comonade exponentielle et fragments](https://github.com/AntheaLiles/k7pl/blob/4a5daa42debaa7cd03199bc8e5a99a356bc85ffe/spec/Spec/C2/ComonadeExponentielleEtFragments.lean) : triplets structurels, diamant des morphismes candidats, intervalles d'usage et distinctions entre ces objets.
-- [C3 — Le système gradué](https://github.com/AntheaLiles/k7pl/blob/4a5daa42debaa7cd03199bc8e5a99a356bc85ffe/spec/Spec/C3/LeSystemeGradue.lean) : définition des intervalles, rappel qu'ils ne suffisent pas à définir des modes structurels, et statut de `thm:morphismes_modes` (`under-review`, `proofsketch`).
-- [C1 — Axiomatique germinale](https://github.com/AntheaLiles/k7pl/blob/4a5daa42debaa7cd03199bc8e5a99a356bc85ffe/spec/Spec/C1/AxiomatiqueGerminale.lean) : sédimentation triadique actuelle — couche 1 linéaire, couche 2 affine, couche 3 cartésienne/non restreinte.
+- [C2 — Comonade exponentielle et fragments](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/spec/Spec/C2/ComonadeExponentielleEtFragments.lean) : triplets structurels, diamant des morphismes candidats, intervalles d'usage et distinctions entre ces objets.
+- [C3 — Le système gradué](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/spec/Spec/C3/LeSystemeGradue.lean) : définition des intervalles, rappel qu'ils ne suffisent pas à définir des modes structurels, et statut de `thm:morphismes_modes` (`under-review`, `proofsketch`).
+- [C1 — Axiomatique germinale](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/spec/Spec/C1/AxiomatiqueGerminale.lean) : sédimentation triadique actuelle — couche 1 linéaire, couche 2 affine, couche 3 cartésienne/non restreinte.
 - [Audit typé C-01/C-02](migration--L1-C01-C02-TYPED-INTERFACE-AUDIT-2026-10-11) : signatures, domaines et preuves conditionnelles des interfaces et des modes.
 
 **État final de cette note :** opportunité de recherche documentée ; `Rel` hors périmètre normatif actuel ; aucune promotion d'un énoncé au statut de preuve ; porte C inchangée.

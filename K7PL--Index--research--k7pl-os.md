@@ -13,6 +13,6 @@ Generated from the canonical K7PL docs/ tree.
 - [R5 — Permissions mémoire, emprunt, aliasing et logique de séparation (P2)](research--k7pl-os--R5-memoire-emprunt-aliasing-logique-separation) (research/k7pl-os/R5-memoire-emprunt-aliasing-logique-separation.md)
 - [R6 — Grades, budgets, WCET et temps réel (P3)](research--k7pl-os--R6-grades-budgets-WCET-temps-reel) (research/k7pl-os/R6-grades-budgets-WCET-temps-reel.md)
 - [R7 — Pannes, ressources linéaires et persistance (P3)](research--k7pl-os--R7-pannes-ressources-lineaires-persistance) (research/k7pl-os/R7-pannes-ressources-lineaires-persistance.md)
-- [R8 — Comparaison d’OS et d’architectures voisines (P2, parallèle)](research--k7pl-os--R8-comparaison-systemes-exploitation) (research/k7pl-os/R8-comparaison-systemes-exploitation.md)
+- [R8 — Comparaison d’OS et d’architectures voisines](research--k7pl-os--R8-comparaison-systemes-exploitation) (research/k7pl-os/R8-comparaison-systemes-exploitation.md)
 - [R9 — Model checking, contre-exemples et traçabilité (P3, transversal)](research--k7pl-os--R9-model-checking-contre-exemples-tracabilite) (research/k7pl-os/R9-model-checking-contre-exemples-tracabilite.md)
 - [Dossiers de recherche — K7PL et conception d’un OS](research--k7pl-os--README) (research/k7pl-os/README.md)

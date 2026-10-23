@@ -95,7 +95,7 @@ Proposed decision:
 - Role placeholder « responsable preuve » replaced by the single decision-maker
   ([ADR-0011](decisions--0011-decision-records-roles-and-workstream-n)).
 - **Source of the « zero axiom » rule:** the instruction found it in
-  [`.claude/CLAUDE.md`](https://github.com/AntheaLiles/k7pl/blob/4a5daa42debaa7cd03199bc8e5a99a356bc85ffe/.claude/CLAUDE.md) and the project rules, not in `spec/`; the
+  [`.claude/CLAUDE.md`](https://github.com/AntheaLiles/k7pl/blob/81bd04b2bd39c0e91d119d6b7a014931517d4db4/.claude/CLAUDE.md) and the project rules, not in `spec/`; the
   context and the rejected alternative keep the draft's wording « the specification requires ».
 - Lean issue #7463 is cited by the draft; the port did not check it.
 - `Proofs.*`, `Prelude.*`, `reports/axioms.json` and `docs/assumptions.md` are the plan's names.
