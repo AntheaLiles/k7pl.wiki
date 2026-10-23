@@ -7,7 +7,7 @@ Dix dossiers autonomes (R0–R9) cadrent les recherches nécessaires pour évalu
 | [R0](research--k7pl-os--R0-modele-menace-matrice-assurance) | Modèle de menace et matrice d’assurance | P0 |
 | [R1](research--k7pl-os--R1-autorite-capacites-revocation-FFI) | Autorité, capacités et révocation FFI | P1 |
 | [R2](research--k7pl-os--R2-compilation-surete-source-binaire) | Correction de compilation source → binaire | P1 |
-| [R3](research--k7pl-os--R3-confidentialite-integrite-non-interference) | Confidentialité, intégrité et non-interférence | P1 |
+| [R3](research--k7pl-os--R3-confidentialite-integrite-non-interference) | Confidentialité, intégrité et non-interférence — rapport exécuté | P1 |
 | [R4](research--k7pl-os--R4-concurrence-protocoles-vivacite-annulation) | Protocoles, vivacité et annulation | P2 |
 | [R5](research--k7pl-os--R5-memoire-emprunt-aliasing-logique-separation) | Permissions mémoire et logique de séparation | P2 |
 | [R6](research--k7pl-os--R6-grades-budgets-WCET-temps-reel) | Grades, budgets et WCET | P3 |

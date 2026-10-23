@@ -8,7 +8,7 @@ Generated from the canonical K7PL docs/ tree.
 - [R1 — Autorité, capacités et révocation aux frontières FFI (P1)](research--k7pl-os--R1-autorite-capacites-revocation-FFI) (research/k7pl-os/R1-autorite-capacites-revocation-FFI.md)
 - [R2 — Compilation sûre : source → binaire (P1)](research--k7pl-os--R2-compilation-surete-source-binaire) (research/k7pl-os/R2-compilation-surete-source-binaire.md)
 - [R2 — Source-to-Binary Correctness and Zero-Overhead Assurance](research--k7pl-os--R2-source-to-binary-correctness) (research/k7pl-os/R2-source-to-binary-correctness.md)
-- [R3 — Confidentialité, intégrité et non-interférence (P1)](research--k7pl-os--R3-confidentialite-integrite-non-interference) (research/k7pl-os/R3-confidentialite-integrite-non-interference.md)
+- [R3 — Confidentialité, intégrité et non-interférence](research--k7pl-os--R3-confidentialite-integrite-non-interference) (research/k7pl-os/R3-confidentialite-integrite-non-interference.md)
 - [R4 — Concurrence, protocoles, vivacité et annulation (P2)](research--k7pl-os--R4-concurrence-protocoles-vivacite-annulation) (research/k7pl-os/R4-concurrence-protocoles-vivacite-annulation.md)
 - [R5 — Permissions mémoire, emprunt, aliasing et logique de séparation (P2)](research--k7pl-os--R5-memoire-emprunt-aliasing-logique-separation) (research/k7pl-os/R5-memoire-emprunt-aliasing-logique-separation.md)
 - [R6 — Grades, budgets, WCET et temps réel (P3)](research--k7pl-os--R6-grades-budgets-WCET-temps-reel) (research/k7pl-os/R6-grades-budgets-WCET-temps-reel.md)

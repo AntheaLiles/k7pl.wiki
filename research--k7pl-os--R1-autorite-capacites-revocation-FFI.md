@@ -22,10 +22,10 @@ Modèle d’autorité, invariants, scénarios adverses et répartition des oblig
 
 ## Sources
 
-- [Postulats C1](https://github.com/AntheaLiles/k7pl/blob/cf0571ab69bd1edabb76dcdd77418febc618b7a4/spec/Spec/C1/Postulats.lean)
-- [Grades C2](https://github.com/AntheaLiles/k7pl/blob/cf0571ab69bd1edabb76dcdd77418febc618b7a4/spec/Spec/C2/AdjonctionsEtEnrichissement.lean)
-- [Modèles mémoire C4](https://github.com/AntheaLiles/k7pl/blob/cf0571ab69bd1edabb76dcdd77418febc618b7a4/spec/Spec/C4/ModelesDeMemoire.lean)
-- [Invariant mémoire abstrait](https://github.com/AntheaLiles/k7pl/blob/cf0571ab69bd1edabb76dcdd77418febc618b7a4/src/K7pl/MemoryCapability.lean)
+- [Postulats C1](https://github.com/AntheaLiles/k7pl/blob/06da86eae9802cd510306f6108bcf786f6283acf/spec/Spec/C1/Postulats.lean)
+- [Grades C2](https://github.com/AntheaLiles/k7pl/blob/06da86eae9802cd510306f6108bcf786f6283acf/spec/Spec/C2/AdjonctionsEtEnrichissement.lean)
+- [Modèles mémoire C4](https://github.com/AntheaLiles/k7pl/blob/06da86eae9802cd510306f6108bcf786f6283acf/spec/Spec/C4/ModelesDeMemoire.lean)
+- [Invariant mémoire abstrait](https://github.com/AntheaLiles/k7pl/blob/06da86eae9802cd510306f6108bcf786f6283acf/src/K7pl/MemoryCapability.lean)
 - [Genode](https://www.genode.org/documentation/genode-foundations/25.05/architecture/Capability-based_security.html), [CHERIoT RTOS](https://github.com/CHERIoT-Platform/cheriot-rtos/blob/main/docs/architecture.md), [seL4](https://sel4.systems/Verification/)
 
 ## Critère de sortie

@@ -20,7 +20,7 @@ Modèle de coût explicite, séparation entre borne abstraite et borne mesurée,
 
 ## Sources
 
-[Grades C2](https://github.com/AntheaLiles/k7pl/blob/cf0571ab69bd1edabb76dcdd77418febc618b7a4/spec/Spec/C2/AdjonctionsEtEnrichissement.lean), [modèle de budgets](https://github.com/AntheaLiles/k7pl/blob/cf0571ab69bd1edabb76dcdd77418febc618b7a4/src/K7pl/GradeBudget.lean), [ASSURANCE.md](ASSURANCE).
+[Grades C2](https://github.com/AntheaLiles/k7pl/blob/06da86eae9802cd510306f6108bcf786f6283acf/spec/Spec/C2/AdjonctionsEtEnrichissement.lean), [modèle de budgets](https://github.com/AntheaLiles/k7pl/blob/06da86eae9802cd510306f6108bcf786f6283acf/src/K7pl/GradeBudget.lean), [ASSURANCE.md](ASSURANCE).
 
 ## Critère de sortie
 

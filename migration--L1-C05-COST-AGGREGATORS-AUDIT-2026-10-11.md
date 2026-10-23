@@ -14,9 +14,9 @@ Ce document distingue le modèle mathématique idéal, son association aux symbo
 
 ## 1. Sources confrontées
 
-- [C2 — interface du coût budgétaire](https://github.com/AntheaLiles/k7pl/blob/cf0571ab69bd1edabb76dcdd77418febc618b7a4/spec/Spec/C2/ComonadeExponentielleEtFragments.lean), section `sec:c2-interface-cout-budgetaire` et formule `eq:cost-max-both`.
-- [C3 — grammaire des types et effets](https://github.com/AntheaLiles/k7pl/blob/cf0571ab69bd1edabb76dcdd77418febc618b7a4/spec/Spec/C3/GrammaireDesTypes.lean), définition de `\mathcal E` et de la famille temporelle.
-- [C3 — règles de typage](https://github.com/AntheaLiles/k7pl/blob/cf0571ab69bd1edabb76dcdd77418febc618b7a4/spec/Spec/C3/ReglesDeTypage.lean), règle `When`.
+- [C2 — interface du coût budgétaire](https://github.com/AntheaLiles/k7pl/blob/06da86eae9802cd510306f6108bcf786f6283acf/spec/Spec/C2/ComonadeExponentielleEtFragments.lean), section `sec:c2-interface-cout-budgetaire` et formule `eq:cost-max-both`.
+- [C3 — grammaire des types et effets](https://github.com/AntheaLiles/k7pl/blob/06da86eae9802cd510306f6108bcf786f6283acf/spec/Spec/C3/GrammaireDesTypes.lean), définition de `\mathcal E` et de la famille temporelle.
+- [C3 — règles de typage](https://github.com/AntheaLiles/k7pl/blob/06da86eae9802cd510306f6108bcf786f6283acf/spec/Spec/C3/ReglesDeTypage.lean), règle `When`.
 - [Séance 60 — agrégateurs canoniques](history--2026-10-07-pr-02-60-canonical-cost-aggregators).
 - [Registre des objets théoriques](migration--L1-THEORY-OBJECTS), entrée C-05.
 - [Dossier probant du stade C](migration--L1-STAGE-C-EVIDENCE-DOSSIER-2026-10-11), entrée C-05.
