@@ -25,7 +25,7 @@ Statuses are ESTABLISHED, PARTIAL, UNDER REVIEW, IN PROGRESS, OPEN, BLOCKED, and
 
 **Argument:** Architecture and specification expose principal layers and distinguish normative commitments from formal and executable artefacts.
 
-**Evidence:** [ARCHITECTURE.md](ARCHITECTURE), [spec/](https://github.com/AntheaLiles/k7pl/tree/ed03d4a86543eea0addf551747a8a81a43843127/spec), and formal review material.
+**Evidence:** [ARCHITECTURE.md](ARCHITECTURE), [spec/](https://github.com/AntheaLiles/k7pl/tree/cf0571ab69bd1edabb76dcdd77418febc618b7a4/spec), and formal review material.
 
 **Status:** PARTIAL
 
@@ -73,7 +73,7 @@ Statuses are ESTABLISHED, PARTIAL, UNDER REVIEW, IN PROGRESS, OPEN, BLOCKED, and
 
 **Argument:** CI performs configured specification checks, Lean builds, tests, linting, axiom audits, link checks, REUSE checks, and security checks.
 
-**Evidence:** [.github/workflows/ci.yaml](https://github.com/AntheaLiles/k7pl/blob/ed03d4a86543eea0addf551747a8a81a43843127/.github/workflows/ci.yaml), reusable verification workflow, CI records.
+**Evidence:** [.github/workflows/ci.yaml](https://github.com/AntheaLiles/k7pl/blob/cf0571ab69bd1edabb76dcdd77418febc618b7a4/.github/workflows/ci.yaml), reusable verification workflow, CI records.
 
 **Status:** PARTIAL
 
