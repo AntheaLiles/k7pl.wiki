@@ -20,7 +20,7 @@ Petit modèle multi-acteurs, invariants et contre-exemples ; relation de simulat
 
 ## Sources
 
-[Contraintes de valeur C3](https://github.com/AntheaLiles/k7pl/blob/06da86eae9802cd510306f6108bcf786f6283acf/spec/Spec/C3/LesContraintesDeValeur.lean), [règles de typage C3](https://github.com/AntheaLiles/k7pl/blob/06da86eae9802cd510306f6108bcf786f6283acf/spec/Spec/C3/ReglesDeTypage.lean), [sémantique C4](https://github.com/AntheaLiles/k7pl/blob/06da86eae9802cd510306f6108bcf786f6283acf/spec/Spec/C4/SemantiqueOperationnelle.lean), [TLA+](https://lamport.azurewebsites.net/tla/tla.html).
+[Contraintes de valeur C3](https://github.com/AntheaLiles/k7pl/blob/fca400806f0a1fdb02d8c1d27abf81870a227790/spec/Spec/C3/LesContraintesDeValeur.lean), [règles de typage C3](https://github.com/AntheaLiles/k7pl/blob/fca400806f0a1fdb02d8c1d27abf81870a227790/spec/Spec/C3/ReglesDeTypage.lean), [sémantique C4](https://github.com/AntheaLiles/k7pl/blob/fca400806f0a1fdb02d8c1d27abf81870a227790/spec/Spec/C4/SemantiqueOperationnelle.lean), [TLA+](https://lamport.azurewebsites.net/tla/tla.html).
 
 ## Critère de sortie
 

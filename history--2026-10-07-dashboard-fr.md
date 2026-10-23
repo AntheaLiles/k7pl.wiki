@@ -10,7 +10,7 @@ Ce tableau a été établi **sans exécuter l'ancien outillage** : les comptes v
 
 ## 1. Où en est le manuscrit
 
-La spécification est désormais **un projet Verso** (`spec/`), compilé par `lake build` et rendu en HTML (`lake exe spec`) et en PDF (LuaLaTeX). Sa source de référence est le Verso ; l'ancien manuscrit Org-mode est figé dans [`../archives/manuscrit-org/`](https://github.com/AntheaLiles/k7pl/tree/06da86eae9802cd510306f6108bcf786f6283acf/docs/archives/manuscrit-org). La conversion est fidèle : aucun texte n'a été corrigé (voir [`../../scripts/org2verso/`](https://github.com/AntheaLiles/k7pl/tree/06da86eae9802cd510306f6108bcf786f6283acf/scripts/org2verso)).
+La spécification est désormais **un projet Verso** (`spec/`), compilé par `lake build` et rendu en HTML (`lake exe spec`) et en PDF (LuaLaTeX). Sa source de référence est le Verso ; l'ancien manuscrit Org-mode est figé dans [`../archives/manuscrit-org/`](https://github.com/AntheaLiles/k7pl/tree/fca400806f0a1fdb02d8c1d27abf81870a227790/docs/archives/manuscrit-org). La conversion est fidèle : aucun texte n'a été corrigé (voir [`../../scripts/org2verso/`](https://github.com/AntheaLiles/k7pl/tree/fca400806f0a1fdb02d8c1d27abf81870a227790/scripts/org2verso)).
 
 ### Mesures du manuscrit
 
@@ -160,7 +160,7 @@ Critères de sortie suggérés — à ajuster :
 
 ### Le filet de contrôles : porté sur le Verso
 
-Le Verso fait foi depuis le 1er octobre 2026 (décision `D-5`). Les contrôles de l'ancien outillage lisaient le Org ; ils sont **portés en Python** dans [`scripts/controles/`](https://github.com/AntheaLiles/k7pl/tree/06da86eae9802cd510306f6108bcf786f6283acf/scripts/controles) et lancés par `python3 scripts/controle.py` (aussi en CI, job `build`) :
+Le Verso fait foi depuis le 1er octobre 2026 (décision `D-5`). Les contrôles de l'ancien outillage lisaient le Org ; ils sont **portés en Python** dans [`scripts/controles/`](https://github.com/AntheaLiles/k7pl/tree/fca400806f0a1fdb02d8c1d27abf81870a227790/scripts/controles) et lancés par `python3 scripts/controle.py` (aussi en CI, job `build`) :
 
 | Module | Ce qu'il garde |
 |---|---|
