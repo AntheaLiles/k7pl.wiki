@@ -20,7 +20,7 @@ Comparer deux ou trois workflows ; définir un modèle borné, ses invariants, l
 
 ## Sources
 
-[TLA+](https://lamport.azurewebsites.net/tla/tla.html), [TLAPS](https://lamport.azurewebsites.net/pubs/tlaps.pdf), [STATUS.md](STATUS), [ASSURANCE.md](ASSURANCE), [règles de typage C3](https://github.com/AntheaLiles/k7pl/blob/015a5e29b6a437d809ad71d52f2b42bc55448bb1/spec/Spec/C3/ReglesDeTypage.lean).
+[TLA+](https://lamport.azurewebsites.net/tla/tla.html), [TLAPS](https://lamport.azurewebsites.net/pubs/tlaps.pdf), [STATUS.md](STATUS), [ASSURANCE.md](ASSURANCE), [règles de typage C3](https://github.com/AntheaLiles/k7pl/blob/6fac98bf0fea4921652dc273d88c01be4e27d6a9/spec/Spec/C3/ReglesDeTypage.lean).
 
 ## Critère de sortie
 

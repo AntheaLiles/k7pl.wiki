@@ -20,7 +20,7 @@ Définir les observables et relations d’équivalence entre exécutions ; expli
 
 ## Sources
 
-[Grades C2](https://github.com/AntheaLiles/k7pl/blob/015a5e29b6a437d809ad71d52f2b42bc55448bb1/spec/Spec/C2/AdjonctionsEtEnrichissement.lean), [schémas de métathéorie C2](https://github.com/AntheaLiles/k7pl/blob/015a5e29b6a437d809ad71d52f2b42bc55448bb1/spec/Spec/C2/SixSchemasDeMetatheorie.lean), [ct-verif](https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/almeida), [ASSURANCE.md](ASSURANCE).
+[Grades C2](https://github.com/AntheaLiles/k7pl/blob/6fac98bf0fea4921652dc273d88c01be4e27d6a9/spec/Spec/C2/AdjonctionsEtEnrichissement.lean), [schémas de métathéorie C2](https://github.com/AntheaLiles/k7pl/blob/6fac98bf0fea4921652dc273d88c01be4e27d6a9/spec/Spec/C2/SixSchemasDeMetatheorie.lean), [ct-verif](https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/almeida), [ASSURANCE.md](ASSURANCE).
 
 ## Critère de sortie
 

@@ -20,7 +20,7 @@ Machine à états du cycle de vie des acteurs et ressources, points de crash, in
 
 ## Sources
 
-[Sémantique C4](https://github.com/AntheaLiles/k7pl/blob/015a5e29b6a437d809ad71d52f2b42bc55448bb1/spec/Spec/C4/SemantiqueOperationnelle.lean), [architecture système C4](https://github.com/AntheaLiles/k7pl/blob/015a5e29b6a437d809ad71d52f2b42bc55448bb1/spec/Spec/C4/EchelleDuSysteme.lean), [contraintes de valeur C3](https://github.com/AntheaLiles/k7pl/blob/015a5e29b6a437d809ad71d52f2b42bc55448bb1/spec/Spec/C3/LesContraintesDeValeur.lean), [ASSURANCE.md](ASSURANCE).
+[Sémantique C4](https://github.com/AntheaLiles/k7pl/blob/6fac98bf0fea4921652dc273d88c01be4e27d6a9/spec/Spec/C4/SemantiqueOperationnelle.lean), [architecture système C4](https://github.com/AntheaLiles/k7pl/blob/6fac98bf0fea4921652dc273d88c01be4e27d6a9/spec/Spec/C4/EchelleDuSysteme.lean), [contraintes de valeur C3](https://github.com/AntheaLiles/k7pl/blob/6fac98bf0fea4921652dc273d88c01be4e27d6a9/spec/Spec/C3/LesContraintesDeValeur.lean), [ASSURANCE.md](ASSURANCE).
 
 ## Critère de sortie
 

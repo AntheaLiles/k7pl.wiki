@@ -3,6 +3,7 @@
 Generated from the canonical K7PL docs/ tree.
 
 - [R0 — Modèle de menace et matrice d’assurance (P0)](research--k7pl-os--R0-modele-menace-matrice-assurance) (research/k7pl-os/R0-modele-menace-matrice-assurance.md)
+- [R0 — Threat Model and Assurance Matrix](research--k7pl-os--R0-threat-model-assurance-matrix) (research/k7pl-os/R0-threat-model-assurance-matrix.md)
 - [R1 — Autorité, capacités et révocation aux frontières FFI (P1)](research--k7pl-os--R1-autorite-capacites-revocation-FFI) (research/k7pl-os/R1-autorite-capacites-revocation-FFI.md)
 - [R2 — Compilation sûre : source → binaire (P1)](research--k7pl-os--R2-compilation-surete-source-binaire) (research/k7pl-os/R2-compilation-surete-source-binaire.md)
 - [R3 — Confidentialité, intégrité et non-interférence (P1)](research--k7pl-os--R3-confidentialite-integrite-non-interference) (research/k7pl-os/R3-confidentialite-integrite-non-interference.md)

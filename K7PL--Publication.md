@@ -1,6 +1,6 @@
 # K7PL wiki publication
 
-- Canonical source: docs/ at commit 015a5e29b6a4 (https://github.com/AntheaLiles/k7pl/commit/015a5e29b6a437d809ad71d52f2b42bc55448bb1).
+- Canonical source: docs/ at commit 6fac98bf0fea (https://github.com/AntheaLiles/k7pl/commit/6fac98bf0fea4921652dc273d88c01be4e27d6a9).
 - Source of truth: the repository, changed through pull requests.
 - Export scope: every file below docs/ except docs/archives/**.
 - Markdown pages use deterministic, collision-checked wiki names; source paths and SHA-256 hashes are recorded in Publication-manifest.json.
@@ -10,7 +10,7 @@
 
 ## Export counts
 
-- Markdown source pages: 263
+- Markdown source pages: 264
 - Non-Markdown resources: 3
 - Generated indexes: 14
 - Excluded directory: docs/archives/
