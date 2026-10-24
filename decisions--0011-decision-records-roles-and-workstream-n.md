@@ -146,7 +146,7 @@ Proposed by the process note and not done yet: one row for `docs/decisions/` in
   owner's « oui » was given in the working session of 2026-10-20 and is relayed here as given.
 - **Field layout:** the process note put the fields in YAML front matter. Every Markdown file of
   the repository opens with its REUSE header comment
-  ([`.claude/skills/writing-rules.md`](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/.claude/skills/writing-rules.md), §4), after which a
+  ([`.claude/skills/writing-rules.md`](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/.claude/skills/writing-rules.md), §4), after which a
   YAML block would no longer be front matter; the fields are therefore a table under the title.
 - **Acceptance wording:** the process note says an agent « never sets accepted ». This record and
   [ADR-0012](decisions--0012-k-as-normative-home-of-c3-c4) were prepared with the status Accepted by an

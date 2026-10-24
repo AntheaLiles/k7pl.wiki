@@ -46,7 +46,7 @@ Les étiquettes d’état `PARTIEL` et `OUVERT` sont des conclusions d’audit, 
 
 ## 3. Résultat formel ajouté : arithmétique budgétaire limitée
 
-Le fichier candidat [`src/K7pl/GradeBudget.lean`](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/src/K7pl/GradeBudget.lean) définit la soustraction tronquée sur `ℕ∞` selon D8, prouve la loi de compatibilité pour toute multiplicité naturelle **finie** et fournit un contre-exemple à l’extension à une multiplicité infinie. L’objet est isolé sous `K7pl.GradeBudget` et relié au module racine pour qu’il fasse partie de la compilation de la bibliothèque.
+Le fichier candidat [`src/K7pl/GradeBudget.lean`](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/src/K7pl/GradeBudget.lean) définit la soustraction tronquée sur `ℕ∞` selon D8, prouve la loi de compatibilité pour toute multiplicité naturelle **finie** et fournit un contre-exemple à l’extension à une multiplicité infinie. L’objet est isolé sous `K7pl.GradeBudget` et relié au module racine pour qu’il fasse partie de la compilation de la bibliothèque.
 
 Ce résultat, même si sa compilation est validée par CI, ne prouverait que les identités arithmétiques énoncées dans ce module. Il ne prouverait pas :
 - le domaine de l’opération partielle `Consume` ;

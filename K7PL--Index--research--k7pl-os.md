@@ -2,6 +2,7 @@
 
 Generated from the canonical K7PL docs/ tree.
 
+- [K7OS — Dossier d'exploration conjointe](research--k7pl-os--K7OS-EXPLORATION-CONJOINTE) (research/k7pl-os/K7OS-EXPLORATION-CONJOINTE.md)
 - [R9 — Vecteur de test : course entre annulation et commit](research--k7pl-os--models--R9-CancelRace-Test-Vector) (research/k7pl-os/models/R9-CancelRace-Test-Vector.md)
 - [R0 — Modèle de menace et matrice d’assurance (P0)](research--k7pl-os--R0-modele-menace-matrice-assurance) (research/k7pl-os/R0-modele-menace-matrice-assurance.md)
 - [R0 — Threat Model and Assurance Matrix](research--k7pl-os--R0-threat-model-assurance-matrix) (research/k7pl-os/R0-threat-model-assurance-matrix.md)

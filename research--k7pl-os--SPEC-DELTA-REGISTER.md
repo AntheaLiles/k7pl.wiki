@@ -7,14 +7,15 @@ SPDX-License-Identifier: CC-BY-4.0
 
 **Date de rédaction :** 2026-10-24  
 **Statut :** document de travail non normatif ; registre initial, incomplet par construction.  
-**Révision de référence du dépôt :** `AntheaLiles/k7pl@6062a683aa8c14c9bb396632ec070cba69c90623`.  
+**Révision de rédaction initiale :** `AntheaLiles/k7pl@6062a683aa8c14c9bb396632ec070cba69c90623`.
+**Base de consolidation de la PR #300 :** `AntheaLiles/k7pl@76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd`.
 **Périmètre :** évolutions à examiner pour la spécification K7PL, son modèle formel et sa future toolchain MLIR/LLVM. Aucune modification normative n'est décidée par ce document.
 
 ## 1. Objet et règle de lecture
 
 Ce registre transforme les résultats de recherche R0–R9 et les décisions de conception exprimées au cours des échanges en un inventaire traçable des compléments, ajustements, clarifications et obligations de preuve à instruire dans la spécification.
 
-L'objectif premier est la fiabilité du **langage K7PL et de sa toolchain**. L'OS envisagé en K7PL est un cas d'étude exigeant, utile pour révéler les lacunes de la sémantique, des types, des capacités, des effets, de la concurrence et de la compilation. Il ne doit pas devenir une spécification indépendante qui dicterait prématurément le langage ou choisirait son matériel.
+L'objectif premier est la fiabilité du **langage K7PL et de sa toolchain**. L'OS envisagé en K7PL est un cas d'étude exigeant, utile pour révéler les lacunes de la sémantique, des types, des capacités, des effets, de la concurrence et de la compilation. Il ne doit pas devenir une spécification indépendante qui dicterait prématurément le langage ou choisirait son matériel. Les variantes d'architecture, les mécanismes système et les objectifs de réalisation déjà étudiés sont conservés séparément dans [K7OS — Exploration conjointe](research--k7pl-os--K7OS-EXPLORATION-CONJOINTE), afin que leur retrait d'une clause normative ne soit pas interprété comme un abandon de la cible.
 
 Le registre distingue quatre états qui ne sont pas interchangeables :
 
@@ -29,14 +30,16 @@ Ce document ne prescrit pas encore la rédaction définitive des clauses normati
 
 ## 2. Provenance et limites de la consolidation
 
-Le registre prend en compte les rapports R0, R1, R2, R3, R6, R7, R8 et R9 présents dans le dépôt au moment de sa rédaction. Les rapports détaillés R4 et R5 ont été consultés sur leurs branches de recherche, mais leurs PR restent ouvertes et ne sont pas encore intégrées à la révision courante de `main` :
+Le registre a été rédigé initialement à partir de la révision `6062a683aa8c14c9bb396632ec070cba69c90623` et des rapports disponibles alors. Pour la présente mise à jour sur la PR #300, la base de comparaison de la spécification est `main@76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd` (2026-10-24). Ce SHA est une base de travail pour cette PR, pas l'affirmation que tous les fichiers normatifs ont fait l'objet d'un nouvel audit exhaustif.
 
-- R4 : [PR #286 — concurrence, protocoles, vivacité et annulation](https://github.com/AntheaLiles/k7pl/pull/286), branche `research/r4-concurrency-liveness-cancellation-reconciled-2026-10-23`, tête `ed14fe8512bf88b4813677e2602f4f4b247af101\).
-- R5 : [PR #287 — permissions mémoire, emprunt, aliasing et logique de séparation](https://github.com/AntheaLiles/k7pl/pull/287), branche `research/r5-memory-borrowing-aliasing-separation-2026-10-23`, tête `a9454e41f391adcdb6908757f05b707e04a93153`.
+Les dossiers R0–R9 sont désormais tous présents dans le dépôt de travail. Les PR R4 et R5, ouvertes lors de la rédaction initiale du registre, ont été fusionnées avant cette révision :
 
-Leur contenu est exploité comme résultat de recherche provisoire ; leur intégration définitive au registre dépendra de la réconciliation et de la relecture des rapports fusionnés. Il ne faut pas prétendre que R4 et R5 sont déjà présents dans `main`.
+- R4 — [PR #286, concurrence, protocoles, vivacité et annulation](https://github.com/AntheaLiles/k7pl/pull/286), fusionnée le 2026-10-24 à 12:49:29 UTC ; commit de fusion `7db485bdeba67195a3827406d5c4b6449c54af32`.
+- R5 — [PR #287, permissions mémoire, emprunt, aliasing et logique de séparation](https://github.com/AntheaLiles/k7pl/pull/287), fusionnée le 2026-10-24 à 12:52:26 UTC ; commit de fusion `76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd`.
 
-Les rapports s'appuient eux-mêmes sur plusieurs révisions antérieures du dépôt. Le SHA de référence ci-dessus désigne la base de création de ce registre, pas un nouvel audit exhaustif de chaque fichier normatif à ce SHA. Avant toute modification de la spec, les constats liés à C1–C6 et aux annexes devront être revérifiés sur la tête de branche alors courante.
+Leur présence dans `main` établit l'intégration des **rapports de recherche**, non celle de leurs recommandations dans les clauses normatives. Les sources d'analyse de R0–R9 sont des snapshots de dates et de commits différents ; les liens doivent être lus comme provenance de la recherche. Avant de modifier une règle normative ou de déclarer une obligation close, il faut confronter la clause à la tête courante, établir ses hypothèses et vérifier l'artefact de preuve pertinent.
+
+Les éléments d'architecture système retirés ou rendus non prescriptifs ne doivent pas disparaître. Le dossier [K7OS — Exploration conjointe](research--k7pl-os--K7OS-EXPLORATION-CONJOINTE) les conserve comme cibles historiques, variantes de réalisation, mécanismes candidats et obligations ouvertes. Le registre présent reste centré sur les évolutions du langage K7PL, de son modèle formel et de sa toolchain ; le dossier K7OS garde les options propres au système d'exploitation. Les deux se référencent sans confondre une option d'architecture avec une exigence normative du langage.
 
 ## 3. Décisions et contraintes de conception déjà exprimées
 
@@ -71,7 +74,7 @@ Les points suivants doivent guider le dépouillement ; ils ne valent pas preuve 
 
 ## 4. Registre des deltas à instruire
 
-Les priorités sont des priorités d'instruction, pas l'ordre obligatoire des commits normatifs. « Cible » désigne les fichiers à examiner, non une décision définitive de déplacer ou réécrire leur contenu.
+Les priorités sont des priorités d'instruction, pas l'ordre obligatoire des commits normatifs. « Cible » désigne les fichiers à examiner, non une décision définitive de déplacer ou réécrire leur contenu. Chaque delta doit être affecté au bon niveau : garantie du langage, contrat de profil, preuve de raffinement, runtime/noyau, hypothèse de plateforme ou cible propre à K7OS. Les choix de réalisation qui ne sont pas universels sont reportés dans [K7OS — Exploration conjointe](research--k7pl-os--K7OS-EXPLORATION-CONJOINTE), sans être supprimés de l'historique de recherche.
 
 ### A. Périmètre normatif, hypothèses et états des preuves
 
@@ -404,36 +407,36 @@ Les fichiers suivants constituent les premiers lieux de confrontation du registr
 
 ### C1 — Postulats et axiomatique
 
-- [Postulats](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C1/Postulats.lean) et [axiomatique germinale](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C1/AxiomatiqueGerminale.lean) : distinguer les postulats sémantiques, les choix de profil, les hypothèses d'exécution et les objectifs d'assurance ; vérifier que les exclusions sont explicites.
-- [Guide de lecture](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C1/GuideDeLecture.lean) : assurer que le statut des propositions, preuves et hypothèses se lit sans ambiguïté.
+- [Postulats](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C1/Postulats.lean) et [axiomatique germinale](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C1/AxiomatiqueGerminale.lean) : distinguer les postulats sémantiques, les choix de profil, les hypothèses d'exécution et les objectifs d'assurance ; vérifier que les exclusions sont explicites.
+- [Guide de lecture](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C1/GuideDeLecture.lean) : assurer que le statut des propositions, preuves et hypothèses se lit sans ambiguïté.
 
 ### C2 — Métathéorie et raffinement
 
-- [Six schémas de métathéorie](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C2/SixSchemasDeMetatheorie.lean) : vérifier la portée de chaque schéma et l'écart entre gabarit documentaire, énoncé instancié et preuve.
-- [Système de raffinement](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C2/SystemeDeRaffinement.lean) et [adjonctions/enrichissement](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C2/AdjonctionsEtEnrichissement.lean) : examiner les relations nécessaires à la simulation entre représentations et les conditions d'une composition des preuves.
+- [Six schémas de métathéorie](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C2/SixSchemasDeMetatheorie.lean) : vérifier la portée de chaque schéma et l'écart entre gabarit documentaire, énoncé instancié et preuve.
+- [Système de raffinement](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C2/SystemeDeRaffinement.lean) et [adjonctions/enrichissement](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C2/AdjonctionsEtEnrichissement.lean) : examiner les relations nécessaires à la simulation entre représentations et les conditions d'une composition des preuves.
 - Ne pas transformer un besoin de confidentialité, d'autorité ou de temps en nouvelle coordonnée de grade avant d'avoir établi son statut sémantique.
 
 ### C3 — Types, grades, effets et ressources
 
-- [Noyau effectif](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C3/EffectiveKernel.lean) et [règles de typage](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C3/ReglesDeTypage.lean) : vérifier la couverture du noyau, des règles, des conversions, de la substitution et des cas restants.
-- [Système gradué](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C3/LeSystemeGradue.lean), [contraintes de valeur](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C3/LesContraintesDeValeur.lean) et [structures ouvertes/effets](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C3/StructuresOuvertesEffetsEtMetaTheorie.lean) : relier les grades et effets aux garanties revendiquées ; formaliser le rapport entre dépendances statiques et comportements atteignables.
-- [Grammaire des types](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C3/GrammaireDesTypes.lean) : examiner les contrats de session, les capacités, les modes et les éventuelles règles nécessaires à unsafe/FFI.
+- [Noyau effectif](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C3/EffectiveKernel.lean) et [règles de typage](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C3/ReglesDeTypage.lean) : vérifier la couverture du noyau, des règles, des conversions, de la substitution et des cas restants.
+- [Système gradué](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C3/LeSystemeGradue.lean), [contraintes de valeur](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C3/LesContraintesDeValeur.lean) et [structures ouvertes/effets](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C3/StructuresOuvertesEffetsEtMetaTheorie.lean) : relier les grades et effets aux garanties revendiquées ; formaliser le rapport entre dépendances statiques et comportements atteignables.
+- [Grammaire des types](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C3/GrammaireDesTypes.lean) : examiner les contrats de session, les capacités, les modes et les éventuelles règles nécessaires à unsafe/FFI.
 
 ### C4 — Sémantique, mémoire et acteurs
 
-- [Sémantique opérationnelle](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C4/SemantiqueOperationnelle.lean) : clarifier configuration, transition, état mémoire, trace, observation et coûts.
-- [Modèles de mémoire](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C4/ModelesDeMemoire.lean), [échelle de l'acteur](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C4/EchelleDeLActeur.lean) et [échelle du système](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C4/EchelleDuSysteme.lean) : revisiter H1/H2/H3, frontières de confiance, configurations multi-acteurs, pannes et profils.
-- [Calcul de processus sous-jacent](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C4/CalculDeProcessusSousJacent.lean) et [preuves ouvertes](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C4/CeQueChaquePreuveOuverteYPuise.lean) : fermer la relation de traduction sans confondre simulation, bisimulation et équivalence observationnelle.
+- [Sémantique opérationnelle](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C4/SemantiqueOperationnelle.lean) : clarifier configuration, transition, état mémoire, trace, observation et coûts.
+- [Modèles de mémoire](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C4/ModelesDeMemoire.lean), [échelle de l'acteur](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C4/EchelleDeLActeur.lean) et [échelle du système](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C4/EchelleDuSysteme.lean) : revisiter H1/H2/H3, frontières de confiance, configurations multi-acteurs, pannes et profils.
+- [Calcul de processus sous-jacent](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C4/CalculDeProcessusSousJacent.lean) et [preuves ouvertes](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C4/CeQueChaquePreuveOuverteYPuise.lean) : fermer la relation de traduction sans confondre simulation, bisimulation et équivalence observationnelle.
 
 ### C5–C6 — Élaboration et compilation
 
-- [Théorème d'élaboration](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C5/LeTheoremeDElaboration.lean), [déclaration de macros](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C5/CeQuUneMacroDeclare.lean) et [S-expressions universelles](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C5/SExpressionsUniverselles.lean) : préciser la sémantique de la source canonique, la phase d'expansion et les obligations liées à du code exécuté au moment de la compilation.
-- [Processus de compilation](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C6/LeProcessusDeCompilation.lean), [sortie du solveur](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C6/CeQueLeSolveurRetourne.lean) et [stratégies de vérification/test](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/C6/StrategiesDeVerificationEtDeTest.lean) : construire le contrat par étape, expliciter les éléments de confiance, tracer les certificats et séparer preuve, validation, test et mesure.
+- [Théorème d'élaboration](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C5/LeTheoremeDElaboration.lean), [déclaration de macros](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C5/CeQuUneMacroDeclare.lean) et [S-expressions universelles](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C5/SExpressionsUniverselles.lean) : préciser la sémantique de la source canonique, la phase d'expansion et les obligations liées à du code exécuté au moment de la compilation.
+- [Processus de compilation](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C6/LeProcessusDeCompilation.lean), [sortie du solveur](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C6/CeQueLeSolveurRetourne.lean) et [stratégies de vérification/test](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/C6/StrategiesDeVerificationEtDeTest.lean) : construire le contrat par étape, expliciter les éléments de confiance, tracer les certificats et séparer preuve, validation, test et mesure.
 
 ### Annexes
 
-- [Capacités et mémoire](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/AnnexeA/CapabilitesEtMemoire.lean) : aligner vocabulaire, codes d'erreur et contrats sur les règles réellement spécifiées.
-- [Frontières de couches](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/AnnexeA/FrontieresDeCouchesEtDisciplineDe.lean), [protocoles et topologie](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/AnnexeA/ProtocolesSessionsEtTopologieDistribuee.lean), [contraintes de valeur et preuves résiduelles](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/spec/Spec/AnnexeA/ContraintesDeValeurEtPreuvesResiduelles.lean) : éliminer les glissements entre intention architecturale, hypothèse et garantie.
+- [Capacités et mémoire](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/AnnexeA/CapabilitesEtMemoire.lean) : aligner vocabulaire, codes d'erreur et contrats sur les règles réellement spécifiées.
+- [Frontières de couches](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/AnnexeA/FrontieresDeCouchesEtDisciplineDe.lean), [protocoles et topologie](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/AnnexeA/ProtocolesSessionsEtTopologieDistribuee.lean), [contraintes de valeur et preuves résiduelles](https://github.com/AntheaLiles/k7pl/blob/4bbf68181f3669697d414443e65efd61a0de6653/spec/Spec/AnnexeA/ContraintesDeValeurEtPreuvesResiduelles.lean) : éliminer les glissements entre intention architecturale, hypothèse et garantie.
 
 ## 7. Ordre de travail proposé après dépouillement complet
 
@@ -441,7 +444,7 @@ L'ordre suivant permet de réduire les ambiguïtés en amont et d'éviter de cor
 
 ### P0 — Stabiliser les revendications et leur périmètre
 
-1. Revalider les rapports R0–R9 contre une tête de dépôt commune et intégrer définitivement les rapports R4/R5.
+1. Les rapports R4/R5 étant fusionnés dans `main` (PR #286/#287), confronter leurs constats à la tête courante des sources normatives ; leur intégration documentaire ne vaut pas clôture des obligations de preuve. Reporter les cibles système retirées des clauses générales dans [K7OS — Exploration conjointe](research--k7pl-os--K7OS-EXPLORATION-CONJOINTE).
 2. Marquer chaque revendication à portée globale comme garantie, objectif, hypothèse ou obligation ouverte.
 3. Corriger les formulations absolues sur l'isolation, le progrès, la mémoire, le rejeu, le temps réel et la correction de compilation lorsque leurs prémisses manquent.
 4. Figer uniquement les distinctions conceptuelles nécessaires : langage vs système, sûreté vs vivacité, capacité logique vs autorité effective, coût abstrait vs WCET, modèle de panne vs profil nominal.
@@ -496,3 +499,22 @@ Ce registre ne sera considéré comme exploitable pour planifier les modificatio
 - les états de preuve ne seront pas déduits du style du texte, du nom du théorème ou de la seule réussite de CI.
 
 **Conclusion provisoire.** Les recherches convergent vers un besoin de contrats et de relations de préservation, pas vers l'ajout immédiat de primitives ou de coordonnées de grade. Les évolutions les plus structurantes concernent la frontière sûr/unsafe, le modèle mémoire et l'autorité effective, la sémantique complète des acteurs et des traces, la distinction entre sûreté et vivacité, et la chaîne de correction source–IR–binaire. Ce registre sera affiné au fil du QCM et du dépouillement des rapports ; il ne déclare aucune de ces propriétés démontrée.
+
+## 9. Traçabilité vers l'exploration K7OS
+
+Les deltas ci-dessous ont deux destinations possibles qui doivent rester distinctes : la définition et l'assurance de K7PL d'une part, la conception d'un système concret K7OS d'autre part. Un même thème peut nécessiter les deux, avec des obligations différentes.
+
+| Famille de deltas | Traitement K7PL à poursuivre | Conservation / exploration K7OS |
+|---|---|---|
+| D-01 à D-03 — garanties, statuts de preuve, menaces et TCB | Définir les garanties intrinsèques et les hypothèses de profil ; traçabilité des preuves | Profils de menace, frontières de confiance, options d'isolation et démarrage |
+| D-04 à D-08 — unsafe, FFI, capacités, mémoire et hors-domaine | Contrats du langage, sémantique et preuves H1/H2/H3 ; simulation vers l'exécution | Tables de handles, frontières natives, isolation, stratégie DMA, modèles d'autorité candidats |
+| D-09 à D-10 — confidentialité, intégrité et observables | Relations d'équivalence, observations, déclassification et obligations relationnelles | Canaux temporels/auxiliaires, journaux, observateurs et profils de co-résidence |
+| D-11 à D-13 — attente, progression, erreur, timeout et annulation | Formaliser `Sim`, transitions et propriétés distinctes de progrès/terminaison | Ordonnanceur, files, protocoles candidats, arbitrage commit/annulation et récupération |
+| D-14 à D-15 et D-22 — grades, budget, WCET et coût | Clarifier coûts abstraits et contrats ; relier source et binaire | Quotas, cible temps réel, mesures matérielles, latence, coûts de changement de domaine |
+| D-16 à D-17 — panne, journal, checkpoint et commit | Définir la sémantique abstraite du modèle de panne pris en charge | Supervision, battements de cœur, snapshots, journaux, durabilité et effets externes |
+| D-18 à D-21 — simulation, compilation, TCB et traçabilité | Relations de préservation de la source aux IR/binaires ; preuve et evidence ledger | Outillage de build, mécanismes de confinement de phase 0, signature/provenance, configuration de déploiement |
+| D-23 à D-24 — machine abstraite, profils et comparaison | Exprimer la machine abstraite sans choisir un matériel ; préciser les préconditions de réalisation | Comparer domaine partagé, unikernel, micro-noyau, capacités matérielles et multikernel |
+| D-25 — model checking et correspondance sémantique | Lier les traces bornées à des projections définies vers la sémantique | Banc de falsification K7OS, vecteurs de test, traces de concurrence et de reprise |
+
+Les 25 lignes restent provisoires. La présence d'une piste dans le dossier K7OS ne clôt pas le delta associé ; inversement, une exigence du langage n'impose pas le mécanisme système utilisé pour la satisfaire.
+
