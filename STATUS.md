@@ -43,7 +43,7 @@ See [ASSURANCE.md](ASSURANCE) for scientific status. CI success does not imply s
 
 ## Generation
 
-The authoritative generator is [scripts/generate_status.py](https://github.com/AntheaLiles/k7pl/blob/f949b95d0ffb4eb113423addb3cca30ee269205a/scripts/generate_status.py). CI is responsible for updating this file; manual edits are not part of the project workflow.
+The authoritative generator is [scripts/generate_status.py](https://github.com/AntheaLiles/k7pl/blob/3baa9637f4b73a1600568ee486641890be64b922/scripts/generate_status.py). CI is responsible for updating this file; manual edits are not part of the project workflow.
 
 <!-- BEGIN:COUVERTURE -->
 ## Liens déclarés spécification ↔ Lean

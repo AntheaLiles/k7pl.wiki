@@ -13,7 +13,7 @@ Dix dossiers autonomes (R0–R9) cadrent les recherches nécessaires pour évalu
 | [R6](research--k7pl-os--R6-grades-budgets-WCET-temps-reel) | Grades, budgets et WCET — rapport exécuté | P3 |
 | [R7](research--k7pl-os--R7-pannes-ressources-lineaires-persistance) | Pannes, ressources linéaires et persistance — rapport exécuté | P3 |
 | [R8](research--k7pl-os--R8-comparaison-systemes-exploitation) | Comparaison d’OS et d’architectures voisines — rapport exécuté | P2, parallèle |
-| [R9](research--k7pl-os--R9-model-checking-contre-exemples-tracabilite) | Model checking, contre-exemples et traçabilité — prototype préparé, exécution TLC restante | P3, transversal |
+| [R9](research--k7pl-os--R9-model-checking-contre-exemples-tracabilite) | Model checking, contre-exemples et traçabilité — exploration TLC bornée exécutée ; lien sémantique K7PL ouvert | P3, transversal |
 
 ## Executed reports
 
@@ -58,4 +58,4 @@ Chaque rapport doit présenter sources primaires, date/version, hypothèses, ré
 
 ## R9 — Model checking et traçabilité
 
-- [R9 — Model checking, contre-exemples et traçabilité](research--k7pl-os--R9-model-checking-contre-exemples-tracabilite) : comparaison TLA+/TLC, Apalache, Lean et tests à état ; modèle borné d’annulation, configurations nominale et négative, témoin à convertir en régression et convention de traçabilité. L’exécution TLC reste une validation ouverte ; aucun résultat de cet outil n’est revendiqué.
+- [R9 — Model checking, contre-exemples et traçabilité](research--k7pl-os--R9-model-checking-contre-exemples-tracabilite) : comparaison TLA+/TLC, Apalache, Lean et tests à état ; modèle borné d’annulation vérifié par TLC en CI. La configuration nominale passe sur 9 états accessibles et la configuration négative reproduit le témoin attendu. La correspondance avec la sémantique normative K7PL reste ouverte.
