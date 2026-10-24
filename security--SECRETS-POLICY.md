@@ -26,7 +26,7 @@ Elle documente les règles attendues. Elle ne prouve pas que chaque réglage Git
 
 - La CI exécute Gitleaks ; ce contrôle réduit le risque mais ne prouve pas l'absence de toute donnée sensible, notamment dans les anciens commits, artefacts ou services externes.
 - Si une fuite est détectée ou suspectée, suspendre le workflow concerné si nécessaire, révoquer/faire tourner le credential, déterminer son périmètre d'accès, examiner les journaux disponibles et documenter l'incident sans republier la valeur.
-- Les vulnérabilités du produit ou de la chaîne de construction doivent être signalées selon [SECURITY.md](https://github.com/AntheaLiles/k7pl/blob/7db485bdeba67195a3827406d5c4b6449c54af32/SECURITY.md).
+- Les vulnérabilités du produit ou de la chaîne de construction doivent être signalées selon [SECURITY.md](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/SECURITY.md).
 - Toute exception doit être limitée, motivée, datée et assortie d'une mesure compensatoire. Une exception n'autorise jamais la conservation d'un secret connu comme compromis.
 
 ## Vérifications opérationnelles requises

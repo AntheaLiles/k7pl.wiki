@@ -5,7 +5,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # K7PL Method
 
-This document records methodological rules currently applicable to K7PL work. Earlier working rules and doctrine are kept in [method/](https://github.com/AntheaLiles/k7pl/tree/7db485bdeba67195a3827406d5c4b6449c54af32/docs/method); dated historical decisions are in [history/](history--README), and the frozen former tooling is in [archives/](https://github.com/AntheaLiles/k7pl/blob/7db485bdeba67195a3827406d5c4b6449c54af32/docs/archives/README.md). None of these becomes current method merely by being retained.
+This document records methodological rules currently applicable to K7PL work. Earlier working rules and doctrine are kept in [method/](https://github.com/AntheaLiles/k7pl/tree/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/docs/method); dated historical decisions are in [history/](history--README), and the frozen former tooling is in [archives/](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/docs/archives/README.md). None of these becomes current method merely by being retained.
 
 **Document version:** 1.0.0  
 **Last updated:** 2026-10-14  
@@ -51,7 +51,7 @@ A current document describes the state presently claimed by the project. A histo
 
 ## Retained method material
 
-The files in [method/](https://github.com/AntheaLiles/k7pl/tree/7db485bdeba67195a3827406d5c4b6449c54af32/docs/method) come from the former working folder; their origin is recorded in [the provenance table](history--2026-10-07-provenance-migration). They are written in French and carry their own dates. This index describes them; it does not decide which of their rules remain current.
+The files in [method/](https://github.com/AntheaLiles/k7pl/tree/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/docs/method) come from the former working folder; their origin is recorded in [the provenance table](history--2026-10-07-provenance-migration). They are written in French and carry their own dates. This index describes them; it does not decide which of their rules remain current.
 
 - [charte-redaction.md](method--charte-redaction) — writing charter (7 September 2026): sentence-length measurements of the manuscript compared with seven reference style guides, and the rules derived from them.
 - [doctrine.md](method--doctrine) — project doctrine (28 August 2026): the order of prevalence (postulates, then axiom, then proofs) and the author's arbitrations on what is postulated and what is constructed.

@@ -108,7 +108,7 @@ Proposed decision:
   (ignored by Git).
 - Repository state when ported (KLean instruction, §2.1, §2.3): klean is pinned by version
   (`pip install kframework==7.1.337`, no hash, in `scripts/ci/k7pl_semantics_install_klean.sh`); the shim is
-  [`scripts/ci/patch_klean_prelude.py`](https://github.com/AntheaLiles/k7pl/blob/7db485bdeba67195a3827406d5c4b6449c54af32/scripts/ci/patch_klean_prelude.py), which removes
+  [`scripts/ci/patch_klean_prelude.py`](https://github.com/AntheaLiles/k7pl/blob/76d8c1c5cb54ebaa6ab43d78b53979f63a0de8fd/scripts/ci/patch_klean_prelude.py), which removes
   one generated `ByteArray.decEq` that collides with Lean 4.34.0, with three unit tests; the
   instruction's static reading of the wheel found 41 `axiom` declarations for Map/Set/List hooks
   in the template Prelude, and INT hooks already written as `def`s.

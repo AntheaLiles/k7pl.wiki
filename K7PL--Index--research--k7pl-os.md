@@ -11,7 +11,7 @@ Generated from the canonical K7PL docs/ tree.
 - [R2 — Source-to-Binary Correctness and Zero-Overhead Assurance](research--k7pl-os--R2-source-to-binary-correctness) (research/k7pl-os/R2-source-to-binary-correctness.md)
 - [R3 — Confidentialité, intégrité et non-interférence](research--k7pl-os--R3-confidentialite-integrite-non-interference) (research/k7pl-os/R3-confidentialite-integrite-non-interference.md)
 - [R4 — Concurrence, protocoles, vivacité et annulation](research--k7pl-os--R4-concurrence-protocoles-vivacite-annulation) (research/k7pl-os/R4-concurrence-protocoles-vivacite-annulation.md)
-- [R5 — Permissions mémoire, emprunt, aliasing et logique de séparation (P2)](research--k7pl-os--R5-memoire-emprunt-aliasing-logique-separation) (research/k7pl-os/R5-memoire-emprunt-aliasing-logique-separation.md)
+- [R5 — Permissions mémoire, emprunt, aliasing et logique de séparation](research--k7pl-os--R5-memoire-emprunt-aliasing-logique-separation) (research/k7pl-os/R5-memoire-emprunt-aliasing-logique-separation.md)
 - [R6 — Grades, budgets, WCET et temps réel (P3)](research--k7pl-os--R6-grades-budgets-WCET-temps-reel) (research/k7pl-os/R6-grades-budgets-WCET-temps-reel.md)
 - [R7 — Pannes, ressources linéaires et persistance (P3)](research--k7pl-os--R7-pannes-ressources-lineaires-persistance) (research/k7pl-os/R7-pannes-ressources-lineaires-persistance.md)
 - [R8 — Comparaison d’OS et d’architectures voisines](research--k7pl-os--R8-comparaison-systemes-exploitation) (research/k7pl-os/R8-comparaison-systemes-exploitation.md)
