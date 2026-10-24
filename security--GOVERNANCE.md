@@ -26,13 +26,13 @@ Cette concentration des responsabilités est un risque connu. Ce document ne pr�
 2. Les décisions de portée scientifique ou architecturale sont prises par la mainteneuse et, lorsqu'elles ont un effet durable, consignées dans les registres de décisions ou la documentation normative appropriée.
 3. Les modifications sont proposées par pull request. Les contrôles automatisés requis doivent réussir avant fusion ; un résultat de CI n'est toutefois ni une revue indépendante ni une validation scientifique.
 4. Les changements touchant la sécurité, les licences, les dépendances, les releases ou les données de suivi doivent expliquer leurs preuves et limites. Les affirmations de conformité ne peuvent être déduites de la seule présence d'un document.
-5. Les versions sont préparées via les procédures décrites dans [CONTRIBUTING.md](https://github.com/AntheaLiles/k7pl/blob/6062a683aa8c14c9bb396632ec070cba69c90623/CONTRIBUTING.md). La publication est un acte explicite de la mainteneuse après vérification du brouillon et des contrôles de release.
+5. Les versions sont préparées via les procédures décrites dans [CONTRIBUTING.md](https://github.com/AntheaLiles/k7pl/blob/ca7b3a76f05d65c2f5705c30c069fba91c3c4f36/CONTRIBUTING.md). La publication est un acte explicite de la mainteneuse après vérification du brouillon et des contrôles de release.
 
 ## Contributions et résolution des conflits
 
-Le canal normal de discussion est GitHub Issues et Pull Requests. Les contributions doivent suivre [CONTRIBUTING.md](https://github.com/AntheaLiles/k7pl/blob/6062a683aa8c14c9bb396632ec070cba69c90623/CONTRIBUTING.md) et le [code de conduite](https://github.com/AntheaLiles/k7pl/blob/6062a683aa8c14c9bb396632ec070cba69c90623/CODE_OF_CONDUCT.md). La mainteneuse peut demander des modifications, différer une proposition jusqu'à clarification de son impact, ou la refuser en expliquant la raison lorsque cela est utile.
+Le canal normal de discussion est GitHub Issues et Pull Requests. Les contributions doivent suivre [CONTRIBUTING.md](https://github.com/AntheaLiles/k7pl/blob/ca7b3a76f05d65c2f5705c30c069fba91c3c4f36/CONTRIBUTING.md) et le [code de conduite](https://github.com/AntheaLiles/k7pl/blob/ca7b3a76f05d65c2f5705c30c069fba91c3c4f36/CODE_OF_CONDUCT.md). La mainteneuse peut demander des modifications, différer une proposition jusqu'à clarification de son impact, ou la refuser en expliquant la raison lorsque cela est utile.
 
-Les signalements de vulnérabilité suivent exclusivement le processus privé décrit dans [SECURITY.md](https://github.com/AntheaLiles/k7pl/blob/6062a683aa8c14c9bb396632ec070cba69c90623/SECURITY.md), et non une issue publique.
+Les signalements de vulnérabilité suivent exclusivement le processus privé décrit dans [SECURITY.md](https://github.com/AntheaLiles/k7pl/blob/ca7b3a76f05d65c2f5705c30c069fba91c3c4f36/SECURITY.md), et non une issue publique.
 
 ## Continuité et limites
 

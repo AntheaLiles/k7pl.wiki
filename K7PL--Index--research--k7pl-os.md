@@ -17,3 +17,4 @@ Generated from the canonical K7PL docs/ tree.
 - [R8 — Comparaison d’OS et d’architectures voisines](research--k7pl-os--R8-comparaison-systemes-exploitation) (research/k7pl-os/R8-comparaison-systemes-exploitation.md)
 - [R9 — Model checking, contre-exemples et traçabilité](research--k7pl-os--R9-model-checking-contre-exemples-tracabilite) (research/k7pl-os/R9-model-checking-contre-exemples-tracabilite.md)
 - [Dossiers de recherche — K7PL et conception d’un OS](research--k7pl-os--README) (research/k7pl-os/README.md)
+- [Registre provisoire des évolutions de la spécification après R0–R9](research--k7pl-os--SPEC-DELTA-REGISTER) (research/k7pl-os/SPEC-DELTA-REGISTER.md)
