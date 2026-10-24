@@ -1,6 +1,6 @@
 # K7PL wiki publication
 
-- Canonical source: docs/ at commit 4bbf68181f36 (https://github.com/AntheaLiles/k7pl/commit/4bbf68181f3669697d414443e65efd61a0de6653).
+- Canonical source: docs/ at commit 025fdd13d18b (https://github.com/AntheaLiles/k7pl/commit/025fdd13d18b6b98ed03a570eefd299a3ccd442b).
 - Source of truth: the repository, changed through pull requests.
 - Export scope: every file below docs/ except docs/archives/**.
 - Markdown pages use deterministic, collision-checked wiki names; source paths and SHA-256 hashes are recorded in Publication-manifest.json.
