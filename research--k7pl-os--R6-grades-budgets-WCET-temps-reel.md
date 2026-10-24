@@ -33,9 +33,9 @@ L’étude se limite aux artefacts versionnés et aux sources scientifiques cit�
 
 Sources du dépôt :
 
-- [C2 — Adjonctions et enrichissement](https://github.com/AntheaLiles/k7pl/blob/ca7b3a76f05d65c2f5705c30c069fba91c3c4f36/spec/Spec/C2/AdjonctionsEtEnrichissement.lean)
-- [Modèle Lean des budgets](https://github.com/AntheaLiles/k7pl/blob/ca7b3a76f05d65c2f5705c30c069fba91c3c4f36/src/K7pl/GradeBudget.lean)
-- [Mise à l’échelle des grades](https://github.com/AntheaLiles/k7pl/blob/ca7b3a76f05d65c2f5705c30c069fba91c3c4f36/src/K7pl/UsageScale.lean)
+- [C2 — Adjonctions et enrichissement](https://github.com/AntheaLiles/k7pl/blob/7db485bdeba67195a3827406d5c4b6449c54af32/spec/Spec/C2/AdjonctionsEtEnrichissement.lean)
+- [Modèle Lean des budgets](https://github.com/AntheaLiles/k7pl/blob/7db485bdeba67195a3827406d5c4b6449c54af32/src/K7pl/GradeBudget.lean)
+- [Mise à l’échelle des grades](https://github.com/AntheaLiles/k7pl/blob/7db485bdeba67195a3827406d5c4b6449c54af32/src/K7pl/UsageScale.lean)
 - [Dossier de concurrence R4](research--k7pl-os--R4-concurrence-protocoles-vivacite-annulation)
 - [Rapport compilation source → binaire R2](research--k7pl-os--R2-source-to-binary-correctness)
 - [Dossier d’assurance scientifique](ASSURANCE)

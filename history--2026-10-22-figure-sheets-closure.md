@@ -16,7 +16,7 @@ figure.
 
 - **Original audit method.** The initial sheets transcribed the nodes and arrows of
   `spec/figures/tikz/<source>.tex`, the twelve sources listed in
-  [`spec/figures/tikz/manifest.json`](https://github.com/AntheaLiles/k7pl/blob/ca7b3a76f05d65c2f5705c30c069fba91c3c4f36/spec/figures/tikz/manifest.json), without opening rendered SVG/PDF
+  [`spec/figures/tikz/manifest.json`](https://github.com/AntheaLiles/k7pl/blob/7db485bdeba67195a3827406d5c4b6449c54af32/spec/figures/tikz/manifest.json), without opening rendered SVG/PDF
   assets. Positions ("left", "below", "loop") were read from coordinates and TikZ positioning keys.
   This describes the audit baseline only. On PR #273, all twelve figure renders were subsequently reviewed
   at readable scale; the latest revisions to the session automaton, fragment nesting and circuit breaker
