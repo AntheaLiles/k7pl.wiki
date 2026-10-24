@@ -26,6 +26,28 @@ edited directly. The source programs are in `tests/examples/` and use the `.k7` 
 The examples run by CI are `(+ 1 (+ 2 3)) → 6` and
 `(select (< 1 2) (+ 1 2) (+ 10 20)) → 3`.
 
+## Rule-by-rule correspondence with KLean
+
+The maintained Lean proof project now gives explicit one-way bridges for each computational
+root rule in this experimental K7PL subset. The source rule labels are the labels in the editable
+Verso K definition; the target constructors are generated from the compiled K definition by
+KLean.
+
+| K rule | Generated KLean constructor | Lean evidence |
+|---|---|---|
+| `k7AddEval` | `Rewrites.k7AddEval` | `K7PL.Bridge.add_root_is_klean_rewrite` |
+| `k7LessThanEval` | `Rewrites.k7LessThanEval` | `K7PL.Bridge.less_than_root_is_klean_rewrite` |
+| `k7SelectTrue` | `Rewrites.k7SelectTrue` | `K7PL.Bridge.select_true_root_is_klean_rewrite` |
+| `k7SelectFalse` | `Rewrites.k7SelectFalse` | `K7PL.Bridge.select_false_root_is_klean_rewrite` |
+
+These results establish the listed root transitions over complete generated configurations. They
+do **not** yet establish a general simulation theorem for every expression-level
+`SurfaceStep`, including all evaluation-context/continuation transitions. The generated
+`Rewrites` relation has a separate preservation theorem for `MachineTyping`; this does not, by
+itself, prove that the K classifier `typeOf` is equivalent to the Lean judgment `HasType`.
+The broader relation, including source contexts, remains an explicit proof obligation. A green
+build or a successful example run does not discharge it.
+
 ## Reproduce
 
 From the repository root, with K available:
@@ -41,6 +63,27 @@ To also run the export to Lean, the proofs and the Verso exposition, with `klean
 ```sh
 make formal-chain
 ```
+
+## D-01 — frontière native (modèle de profil, non normatif)
+
+Le modèle séparé src/k/.build/generated/models/native-boundary.k est extrait d'un bloc
+k7osModel dans la page Verso. Il compare trois cas : appel natif conforme au contrat,
+écriture refusée sous l'hypothèse abstraite d'une frontière appliquée, et écriture native qui
+modifie l'état protégé quand aucune frontière n'est appliquée. Ce modèle n'ajoute aucune
+construction à la grammaire normative de K7PL et ne choisit pas de mécanisme matériel.
+
+La même transition abstraite est explorée par TLC avec deux configurations : la configuration
+BoundaryEnforced = TRUE doit préserver ProtectedIntegrity ; la configuration négative doit
+produire un contre-exemple. Le témoin négatif est fixé sur la valeur 1 : l'état initial
+(protected=0, service=0), l'action NativeWrite(1), puis l'état (protected=1, service=0).
+Lean prouve la préservation pour toutes les traces finies du profil confiné et rejoue explicitement
+ce témoin en un pas. La CI joue également les trois exemples K avec les mêmes valeurs.
+
+Ces résultats sont des corroborations à partir de modèles distincts, pas encore un théorème de
+simulation K↔TLA+ ni une preuve que le modèle correspond à la sémantique normative complète de
+K7PL. Les sources et journaux TLC sont empaquetés avec les sources K, les preuves Lean et la
+documentation Verso dans le workflow de sémantique formelle. La relation de projection entre les
+configurations K complètes, les états TLA+ et K7PL.NativeBoundary.State reste explicitement ouverte.
 
 ## Trust boundary
 

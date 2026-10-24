@@ -33,10 +33,10 @@ Le rapport confronte les passages normatifs, les prototypes Lean disponibles et 
 
 Sources du dépôt :
 
-- [C4 — Échelle du système](https://github.com/AntheaLiles/k7pl/blob/025fdd13d18b6b98ed03a570eefd299a3ccd442b/spec/Spec/C4/EchelleDuSysteme.lean)
-- [C4 — Sémantique opérationnelle](https://github.com/AntheaLiles/k7pl/blob/025fdd13d18b6b98ed03a570eefd299a3ccd442b/spec/Spec/C4/SemantiqueOperationnelle.lean)
-- [C3 — Contraintes de valeur](https://github.com/AntheaLiles/k7pl/blob/025fdd13d18b6b98ed03a570eefd299a3ccd442b/spec/Spec/C3/LesContraintesDeValeur.lean)
-- [C3 — Règles de typage](https://github.com/AntheaLiles/k7pl/blob/025fdd13d18b6b98ed03a570eefd299a3ccd442b/spec/Spec/C3/ReglesDeTypage.lean)
+- [C4 — Échelle du système](https://github.com/AntheaLiles/k7pl/blob/662d14c3494834517c70125ed11953923514738a/spec/Spec/C4/EchelleDuSysteme.lean)
+- [C4 — Sémantique opérationnelle](https://github.com/AntheaLiles/k7pl/blob/662d14c3494834517c70125ed11953923514738a/spec/Spec/C4/SemantiqueOperationnelle.lean)
+- [C3 — Contraintes de valeur](https://github.com/AntheaLiles/k7pl/blob/662d14c3494834517c70125ed11953923514738a/spec/Spec/C3/LesContraintesDeValeur.lean)
+- [C3 — Règles de typage](https://github.com/AntheaLiles/k7pl/blob/662d14c3494834517c70125ed11953923514738a/spec/Spec/C3/ReglesDeTypage.lean)
 - [C4 — Dossier de concurrence R4](research--k7pl-os--R4-concurrence-protocoles-vivacite-annulation)
 - [C4 — Dossier de sûreté mémoire R5](research--k7pl-os--R5-memoire-emprunt-aliasing-logique-separation)
 - [R0 — Modèle de menace et matrice d’assurance](research--k7pl-os--R0-threat-model-assurance-matrix)
