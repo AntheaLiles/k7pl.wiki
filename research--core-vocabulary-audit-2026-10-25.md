@@ -238,3 +238,102 @@ Les cases inconnues du registre doivent rester « non établi » jusqu'à l'appa
 - [Plan de clôture](research--core-vocabulary-closure-plan-2026-10-25) : dépendances, critères de sortie et blocages.
 
 L'intégralité de ce lot est non normative. Il ne résout pas les écarts de contrôle identifiés, ne renomme aucun fichier ou token et ne met pas à jour les preuves. Aucun résultat de CI ou de compilation n'est revendiqué sur cette base.
+
+## 10. Addendum vérifié au HEAD courant après fusion de la PR #306
+
+### 10.1 Identité de la révision et périmètre
+
+- HEAD de `main` observé le 25 octobre 2026 : `a3ac6afece9eecd53064afbd295c710fbbe7eb40` (commit de fusion de la PR #306).
+- L'audit initial porte sur `c88c968e66e5951bbf300efe3e39a515df8d8aa3`. Le tree GitHub du HEAD courant contient 854 chemins, contre 745 dans la photographie initiale. Ces nombres correspondent à deux révisions différentes et ne mesurent pas le seul diff de la PR #306.
+- Le contrôle `main` CI run [40190879024](https://github.com/AntheaLiles/k7pl/actions/runs/40190879024) est terminé avec une conclusion globale `success`. Le job de vérification de l'implémentation Lean a été `skipped`, et un contrôle de dérive BadgeApp également ignoré ; cette exécution n'établit donc pas la recompilation Lean complète. Wiki export, Scorecard, spec Verso, PDF et contrôles disponibles ont réussi.
+- La revue GitHub a examiné les sources à la révision exacte et leurs blobs : `spec/Spec/C3/GrammaireDesTermes.lean` (93be642a9c0ed5990f560be4657e1ff3dfafc45f), `spec/Spec/C3/GrammaireDesTypes.lean` (60df0208198163e9bf76dea24391e29d1f23834f), `spec/Spec/C3/ReglesDeTypage.lean` (ac11edad16bec18a96126371a624977e0659416b), `spec/Spec/C3/EffectiveKernel.lean` (127039c7b93fee5696f2c0b1c81805ba29726bb0), `scripts/controles/croise.py` (a3c367a8cfd3fc2139e829b534e7ca6696b76024) et `docs/tracking/primitives.md` (91a52cd8888c42ac629aaaacff814ba0f587d139).
+
+### 10.2 Conclusions sur les unités et la chaîne de couverture
+
+1. L'équation de grammaire des termes C3 a **48 alternatives**, réparties en 9 valeurs et 39 calculs. Il s'agit d'alternatives du formalisme C3, pas encore d'un décompte établi des tokens concrets de la syntaxe S-expression. Le dictionnaire `EXPECTED` de `croise.py` compte 46 entrées, 9 valeurs et 37 calculs. Ses deux écarts sont `fix` et `declassify`, qui ont des équations spécifiques référencées séparément (`eq:regle-fix` et `eq:regle-declassify`) : ils ne doivent être ni supprimés ni renommés pour faire coïncider le comptage.
+2. La matrice de migration qui annonce 49 occurrences et 48 noms distincts compte les occurrences de règles ; `Alw` y apparaît deux fois. Les 45 entrées `DOING` du registre `primitives.md` sont un troisième dénominateur, daté du 8 octobre 2026. Aucun de ces cardinaux n'est en contradiction avant d'avoir distingué leurs unités, mais l'absence de `fix`/`declassify` du contrôle automatisé demeure un défaut de couverture explicite.
+La syntaxe S-expression de C5 et la grammaire C3 restent deux niveaux à relier. Ce lot n'a pas identifié de table exhaustive `constructeur C3 → token concret → élaboration → AST`; pour cette raison, le nombre de tokens réservés concrets n'est pas encore mesurable avec un dénominateur défendable. Les recherches GitHub ciblées et l'examen des exemples ne prouvent pas l'absence de tokens : ils établissent seulement que le lien complet n'a pas été trouvé dans les sources examinées.
+
+3. La couverture AST/Lean n'est ni nulle ni complète. `spec/Spec/C3/EffectiveKernel.lean` contient de vrais inductifs : `Value` avec `var`, `unit`, `pair`, et `Computation` avec `ret`, `lam`, `app`, `let1`, ainsi que `ValueTyping` et `ComputationTyping`. Le lien de règle existe donc pour **7/48 formes**. Le module est explicitement projeté et conserve `ContextComposition` comme paramètre ; son commentaire dit qu'il ne formalise pas `⊠` complet, la consommation du budget ni `ψ`. Aucun parseur/élaboreur liant les orthographes de surface à ces constructeurs n'a été identifié dans ce lot. `ValueType` ne comprend que `base`, `unit`, `tensor` parmi les types de la grammaire.
+4. C4 comprend 12 patrons purs explicites dans `eq:reductions-pures` et un treizième cas (vecteur non vide) exposé en prose ; `eq:reductions-effets` contient l'opération, l'instance `tick` du schéma d'opération, la progression interne de `scoped` et son retour interprété. Ce comptage de patrons ne peut pas être lu comme 13/48 formes « implémentées » : une introduction peut être la partie gauche d'un redex uniquement avec son éliminateur, et les couches temporelles et système requièrent une relation explicite.
+5. Les tests actuels ne forment pas un corpus de conformité des 48 termes : `tests/SemanticsTest.lean` teste un LTS compteur ; les exemples `.k7` `add.k7` et `select.k7` appartiennent au sous-langage K expérimental (`Int`, `Bool`, `+`, `<`, `select`). `docs/formal-semantics.md` précise qu'il n'existe pas encore de simulation générale reliant toutes les transitions de `SurfaceStep` à KLean. Aucun des 48 IDs n'a de test dédié relié dans le registre.
+
+### 10.3 Contradictions et lacunes prioritaires encore ouvertes
+
+| ID | Constat | Nature | Suite requise, sans modification normative implicite |
+|---|---|---|---|
+| CV-COV-01 | 48 formes de surface, mais seulement 46 clés `EXPECTED`; `fix` et `declassify` sont des règles-éq. hors du motif d'extraction `\\textsc{...}\\frac`. | Lacune du contrôle de couverture. | Étendre l'audit des sources de règles et décider comment tester les deux références spéciales ; ne pas affaiblir le contrôle existant. |
+| CV-COV-02 | Le fragment Lean formalise 7 formes ; la conversion surface→AST et le reste des formes ne sont pas reliés. | Couverture formelle partielle. | Ajouter à la matrice les liens exacts pour chaque forme restante ; distinguer représentation, jugement, exécution et test. |
+| CV-COV-03 | L'ouverture de C4 affirme que préservation/progrès sont « démontrés », alors que les blocs des théorèmes portent `under-review` et `proofsketch`. | Contradiction entre prose et statut de preuve. | Corriger le statut documentaire sous la procédure appropriée ; ne pas déclarer la preuve mécanisée. |
+| CV-COV-04 | `primitives.md` affiche une fiche DONE sur `ν` disant que ses deux règles manquent, alors que C3 contient `eq:regles-nu`, `Out` et `Cop`. | Décalage de registre historique et de source actuelle. | Comparer précisément le périmètre des règles, les hypothèses et les preuves avant de modifier le statut de la fiche. |
+| CV-COV-05 | `WhenBoundary.lean` est un modèle de conservation budgétaire abstrait et non une définition de la règle opérationnelle `When`. | Modèle relié par concept, pas par transition. | Raccorder C-04/D-T2 à une observation de latence typée et à la correction des ressources. |
+| CV-COV-06 | Le type `Vec` est décrit comme dérivé, mais `VecI`/`VecE` possèdent leurs règles et un parcours opérationnel. | Dérivabilité non établie par le seul nom du type. | Comparer les obligations de grade et de contexte du pli indexé à celles d'une construction candidate. |
+| CV-COV-07 | `Slice`/`Cap` ont une grammaire et une règle de typage, mais aucun raccord term-level à une preuve de correction mémoire n'a été établi. | Interface mémoire partiellement formalisée. | Relier règle normative, invariant de capacité, transition mémoire et test de conformité. |
+| CV-COV-08 | Les alias glyphiques sont spécifiés comme macros/AST équivalents, mais les théorèmes généraux d'expansion/hygiène restent en revue. | Frontière de phase et preuve incomplète. | Relier chaque paire à sa déclaration de macro, son AST produit et un test d'équivalence, sans la compter comme primitive nouvelle. |
+
+### 10.4 Conventions de casse et portée du vocabulaire
+
+- La grammaire emploie une majorité de mots de surface minuscules (`return`, `let`, `thunk`, `when`, `declassify`) mais aussi des symboles et des formes mixtes avec paramètres (`λ`, `Λ`, `iter_V`, `operation_ε`, `scoped_f`, `at_n`, `new_E`, `move_{n→m}`). Ce n'est pas une convention de casse unique.
+- Le guide `.claude/skills/writing-rules.md` prescrit CamelCase pour les fichiers/modules Lean, lowerCamelCase pour fonctions/valeurs, UpperCamelCase pour types/structures/classes/namespaces, et snake_case pour les théorèmes. Les noms des règles (`Var`, `OneE`, `Slice`) sont des labels formels ; ils ne doivent pas être assimilés aux mots de surface.
+- La notation mathématique C3 écrit l'abstraction `λx.c`, tandis que `primitives.md` propose les lemmes `lambda`, `fn`, `fun`, `abstraction` mais présente un champ `LEMME-RETENU` mal formé. C5 affirme que la syntaxe concrète commune est une S-expression préfixée ; la correspondance exacte entre l'abstraction C3 et un token de tête dans cette grammaire n'a pas été établie ici. Le statut de `lambda` comme token concret reste donc indéterminé, plutôt que négatif. `thunk` et `when` sont des noms écrits dans la notation C3 ; leur correspondance à des têtes S-expression et aux règles d'élaboration doit être reliée explicitement.
+- Le tableau standard de glyphes de `TableDesGlyphes.lean` comporte 28 couples glyphe/alias ; les glyphes de R-expressions appartiennent à une autre table. Ces alias appartiennent aux macros de bibliothèque et ne doivent pas être ajoutés au décompte des 48 formes du noyau.
+- Aucune propriété de mémorabilité ou d'efficacité cognitive des conventions n'est déclarée mesurée. Ces critères restent des hypothèses à tester, distinctes de la correspondance formelle et de la cohérence avec les grades, les budgets et les garanties temporelles.
+
+### 10.5 Effet de la réponse de l'autrice et ordre des travaux
+
+Le 25 octobre 2026, l'autrice a répondu **A** à Q-METH-002 : arbitrage lexical global après audit ontologique. Cette réponse est enregistrée sous `VOC-2026-10-25-001` dans le registre de décisions. Elle fixe l'ordre de travail, pas un lexique normatif ; aucune forme n'est renommée ni ratifiée.
+
+Ordre suivant : (1) fermer les unités de comptage et les exceptions `fix`/`declassify` dans le contrôle ; (2) terminer la matrice règle→réduction→AST→preuve→test par couche et par forme ; (3) réconcilier les statuts ν/Out/Cop, When, Vec, Slice/Cap et l'état `under-review` des théorèmes ; (4) vérifier exhaustivement les déclarations de macros, alias, consommateurs et occurrences lexicales ; (5) seulement ensuite soumettre la ratification globale des lemmes/tokens. L'exception historique `docs/bibliography/a-sourcer-manques.md` est conservée et n'est pas contournée.
+
+### 10.6 Limites de l'exécution
+
+Le clone Git local et les tests locaux n'ont pas pu être exécutés dans cet environnement, faute de résolution DNS vers `github.com`. L'examen des sources s'est fait via l'API GitHub sur le SHA explicite. La CI citée ci-dessus appartient au commit de base, pas aux modifications de cette branche. Ce rapport reste donc un audit **partiel**, à faire vérifier par les contrôles de la PR et par une exécution de la chaîne Lean ciblée lorsqu'elle sera déclenchée.
+
+### 10.7 Réévaluation de l'exception de consolidation : `docs/bibliography/a-sourcer-manques.md`
+
+Cette exception a été explicitement réexaminée le 25 octobre 2026 sur le HEAD source `a3ac6afece9eecd53064afbd295c710fbbe7eb40`, puis inscrite dans la présente branche. **Verdict : réévaluée, mais retrait physique non clos.**
+
+- Le fichier est toujours présent au chemin historique, blob SHA `0cdbe66fd41668bd3a9887a3ee97cab0f2322a79`, 224 lignes. Il affiche maintenant un bandeau explicite « Statut historique — sourcing daté », précise qu'il restitue l'état du 31 août 2026, et renvoie à l'inventaire consolidé. Son contenu unique retrace les seize lacunes du registre source, dont des références vérifiées à la date, des lacunes requalifiées en travaux de lecture, des sources de référence sur BQN/Uiua et des corrections de faux manques. Il conserve une valeur de provenance qui serait perdue par une suppression sans archive équivalente.
+- La recherche GitHub sur le chemin exact a fait remonter cinq occurrences documentaires dans ce dépôt : `docs/history/README.md`, `docs/history/2026-09-02-plan.md`, `docs/history/2026-10-07-provenance-migration.md`, `docs/research/core-vocabulary-historical-inventory-2026-10-25.md`, ainsi que la liste de migration des dossiers bibliographiques dans `docs/tracking/LANGUAGE-MIGRATION.md`. Les usages explicites le qualifient d'historique et conservent la trace de sa migration. La recherche ciblée n'a fait apparaître aucun appel de script, test ou workflow le lisant comme entrée d'exécution ; cette conclusion est limitée à la recherche de références et n'est pas une analyse statique exhaustive de tous les chemins d'accès possibles.
+- Le registre courant de bibliographie cité comme source de génération de références est `docs/bibliography/references.json`, pas ce document de sourçage en Markdown. Aucun lien de dépendance de génération entre le fichier et le rendu Verso/PDF n'a été identifié dans les sources examinées.
+- L'index `docs/history/README.md` déclare déjà que le remplacement du chemin a été bloqué par un contrôle de sécurité de l'outil et nomme ce fichier comme unique retrait restant. Ce blocage est respecté : aucune suppression, réécriture, contournement ni tentative de remplacement de ce fichier n'a été effectuée.
+- **Décision de nettoyage :** conserver l'original intact et son bandeau, conserver les références entrantes, compléter l'inventaire avec ce constat et laisser la phase 2 de consolidation ouverte pour le retrait de chemin uniquement. Ne pas déclarer la consolidation documentaire complètement terminée.
+
+Cette réévaluation porte sur la conservation et les dépendances documentaires ; elle ne revérifie pas les DOI ou l'état courant des publications. Tout réemploi scientifique d'une référence du fichier exige une vérification bibliographique séparée.
+
+### 10.8 Décision ADR-0012 et sous-langage KLean : engagement accepté, migration incomplète
+
+L'ADR [0012](decisions--0012-k-as-normative-home-of-c3-c4), présent dans le HEAD de départ sous le blob SHA **e56b06897fa38dbb2e02cce11ea47b5ac0672e68**, porte le statut **Accepted**. Il consigne la décision propriétaire du 19 octobre de faire de K la source normative de la grammaire et de la sémantique C3/C4, les preuves Lean devant travailler sur les types générés par KLean. Il précise simultanément que la réécriture complète n'a pas commencé : aucun bloc K ne définit C3/C4 en entier ; le sous-langage livré couvre cinq formes source seulement ; les preuves de proofs/ portent sur les types générés de ce sous-langage. La portée du mandat pour réécrire les sources normatives reste une question ouverte de l'ADR.
+
+**État observé des artefacts.**
+
+- **spec/Spec/CodeArtifacts.lean** contient la définition K expérimentale extraite de Verso : littéraux Int et Bool, opérations +, <, select, et une fonction de classification de types partielle typeOf. L'entête du bloc dit expressément que ce n'est pas le jugement de typage complet. Le script généré teste les exemples add.k7 et select.k7.
+- **proofs/K7PL/Proof.lean** définit un jugement HasType sur les constructeurs KLean générés, une relation SurfaceStep, puis des preuves de préservation et de progrès sur ce fragment. Le commentaire précise que SurfaceStep n'est pas définitionnellement Rewrites, et que la correspondance entre les équations K de typeOf et HasType n'est pas prouvée.
+- **proofs/K7PL/MachineSoundness.lean** établit une préservation de l'invariant de typage sur la relation Rewrites de configurations générées, mais utilise le jugement structurel explicite ; il ne revendique pas l'équivalence du classificateur K et de ce jugement.
+- **spec/Spec/C3/EffectiveKernel.lean** est un second fragment Lean, directement attaché à la spécification, pour sept formes C3. Aucun théorème ne relie actuellement ce fragment au sous-langage K de cinq formes.
+
+Ces comptes ne peuvent pas être additionnés. **Cinq formes du prototype K plus sept formes du fragment Lean ne signifient pas douze formes couvertes du noyau**, car les formes, AST, jugements et relations opérationnelles ne sont pas reliés entre eux. Aucun test de add.k7 ou de select.k7 ne compte comme test des 48 alternatives C3 sans un lien de traduction vérifié.
+
+### 10.9 Objections de sémantique opérationnelle déjà inscrites aux décisions
+
+Les documents courants contiennent des obligations plus fortes qu'une simple absence de couverture :
+
+- **D-T1 reste ouvert** dans docs/tracking/DECISIONS.md : la catégorie de always/now, le type grammatical de declassify, des formes temporelles et de at_n/move, et l'alignement entre grammaires, règles et réduction ne sont pas décidés.
+- **D-T2 reste ouvert** pour la représentation de l'attente de When. La décision P3-B porte seulement sur la séparation observable de la latence environnementale et du coût de l'automate déclenché ; elle ne fixe pas l'interface exacte ni la sémantique de transition. Les deux décisions apparaissent encore parmi les questions en attente d'une décision de l'autrice dans le registre.
+- **D-P1 / décision 46** relève une contradiction entre la prose de C4 qui annonce une correspondance exacte entre règles d'élimination et réductions pures et les schémas réellement écrits. L'instruction consigne l'absence de pas pour Out, When, Alw⁻, Wait, Slice, Guard et fix, ainsi que des contextes manquants E.i et E[W] pour Proj et Inst, et une règle Unfold mal triée. Le registre précise que l'analyse du 20 octobre est une esquisse papier, non mécanisée.
+- **P-a, contre-exemple candidat de préservation pour VecE** : le registre note que iter₁ [] (return ((),())) peut être typé par VecE en F₁(1⊗1), puis réduit par le cas vide documenté vers return () de type F₁ 1. C'est un contre-exemple candidat inscrit dans une esquisse manuelle, pas encore une réfutation mécanisée ; il exige néanmoins une instruction explicite avant que préservation soit revendiquée comme acquise.
+- **P-b, règle Unfold mal triée** : le même registre note que unfold (fold v) → v transforme un calcul en valeur tandis que la configuration opérationnelle est de la forme ⟨c | μ | τ⟩. Cette incohérence de sortes n'est pas résolue par l'inventaire lexical.
+- **D-ν/Out/Cop** : la présence du bloc eq:regles-nu en C3 et l'existence des formes Out/Cop ne prouvent pas qu'une règle opérationnelle de dépliage et une correspondance avec le terme out c sont complètes. Le texte DONE du registre primitives.md annonçant que deux règles manquent doit être instruit contre les distinctions entre règles de type, constructeurs de termes et pas opérationnels.
+
+Ces faits restent classés « contradictoire » ou « à vérifier » ; aucun texte normatif n'a été modifié dans cette PR. Ils empêchent de déclarer la chaîne sémantique complète ou les théorèmes généraux de préservation/progrès acquis.
+
+### 10.10 Couverture des permaliens de source ajoutés dans la matrice
+
+Le HEAD de la branche comprend désormais des liens vers les lignes exactes des sources pour :
+- les **48/48** formes de terme : ligne de règle C3 ou équation C2, puis lien C4 ou décision ouverte là où la relation de réduction est formulée ou manque ;
+- les **25/25** entrées de types/sessions : ligne correspondante dans `eq:grammaire-types` ; les lignes des règles Vec/Cap, Lam/App, Pack/Open, Gen/Inst, Fold/Unfold et Out/Cop sont ajoutées lorsque pertinentes ;
+- les **4/4** coordonnées de grade, **2/2** entrées d'effet et **2/2** objets adjacents (point fixe et observation coinductive) ;
+- les **19 lignes** du catalogue lexical C5, avec un ancrage aux énoncés de réservation, aux exemples ou aux tableaux de glyphes. Les cinq mots-clés explicitement déclarés réservés sont distingués des têtes de forme seulement observées dans des exemples.
+- les **7 formes** du noyau Lean C3 qui possèdent un AST/jugement, avec des permaliens vers les constructeurs et règles. Trois dérivations d'exemple sont liées séparément ; elles ne sont pas comptées comme tests de conformité.
+
+Ces nombres mesurent la **présence d'un permalien vérifiable**, pas la couverture de preuve, d'exécution ou de tests. Les 0/48 tests par forme dans la matrice restent inchangés. Le lien d'élaboration depuis la syntaxe concrète S-expression, la correspondance au K normatif visé par ADR-0012, et la preuve des propriétés opérationnelles générales restent absents ou ouverts.
