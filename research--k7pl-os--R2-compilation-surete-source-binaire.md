@@ -22,7 +22,7 @@ Diagramme de la chaîne source → IR → backend → binaire → runtime, TCB, 
 
 ## Sources
 
-[CompCert](https://compcert.org/), [Cogent](https://trustworthy.systems/projects/OLD/cogent), [Verve](https://www.microsoft.com/en-us/research/publication/safe-to-the-last-instruction-automated-verification-of-a-type-safe-operating-system/), [seL4](https://sel4.systems/Verification/), [noyau effectif C3](https://github.com/AntheaLiles/k7pl/blob/4c5577cc410e019b1536f81039caebe489c33435/spec/Spec/C3/EffectiveKernel.lean), [sémantique C4](https://github.com/AntheaLiles/k7pl/blob/4c5577cc410e019b1536f81039caebe489c33435/spec/Spec/C4/SemantiqueOperationnelle.lean).
+[CompCert](https://compcert.org/), [Cogent](https://trustworthy.systems/projects/OLD/cogent), [Verve](https://www.microsoft.com/en-us/research/publication/safe-to-the-last-instruction-automated-verification-of-a-type-safe-operating-system/), [seL4](https://sel4.systems/Verification/), [noyau effectif C3](https://github.com/AntheaLiles/k7pl/blob/c88c968e66e5951bbf300efe3e39a515df8d8aa3/spec/Spec/C3/EffectiveKernel.lean), [sémantique C4](https://github.com/AntheaLiles/k7pl/blob/c88c968e66e5951bbf300efe3e39a515df8d8aa3/spec/Spec/C4/SemantiqueOperationnelle.lean).
 
 ## Critère de sortie
 

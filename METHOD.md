@@ -5,10 +5,10 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # K7PL Method
 
-This document records methodological rules currently applicable to K7PL work. Earlier working rules and doctrine are kept in [method/](https://github.com/AntheaLiles/k7pl/tree/4c5577cc410e019b1536f81039caebe489c33435/docs/method); dated historical decisions are in [history/](history--README), and the frozen former tooling is in [archives/](https://github.com/AntheaLiles/k7pl/blob/4c5577cc410e019b1536f81039caebe489c33435/docs/archives/README.md). None of these becomes current method merely by being retained.
+This document records methodological rules currently applicable to K7PL work. Earlier working rules and doctrine are kept in [method/](https://github.com/AntheaLiles/k7pl/tree/c88c968e66e5951bbf300efe3e39a515df8d8aa3/docs/method); dated historical decisions are in [history/](history--README), and the frozen former tooling is in [archives/](https://github.com/AntheaLiles/k7pl/blob/c88c968e66e5951bbf300efe3e39a515df8d8aa3/docs/archives/README.md). None of these becomes current method merely by being retained.
 
-**Document version:** 1.0.0  
-**Last updated:** 2026-10-14  
+**Document version:** 1.1.0  
+**Last updated:** 2026-10-25  
 **Audience:** contributors, reviewers, agents.
 
 ## Artefact discipline
@@ -37,7 +37,7 @@ Review is adversarial evidence. A review should distinguish confirmed defects, c
 
 ## Status vocabulary
 
-Use bounded statuses: ESTABLISHED, PARTIAL, UNDER REVIEW, IN PROGRESS, OPEN, BLOCKED, NOT STARTED. These labels do not imply absolute correctness.
+Use bounded statuses: ESTABLISHED, PARTIAL, UNDER REVIEW, IN PROGRESS, OPEN, BLOCKED, NOT STARTED. These are claim- or workstream-level progress states, not statement kinds or evidence types; they do not imply absolute correctness. For statement-level qualifications (specified, formalised, paper proof, Lean proof, finite model checking, test, measurement, assumption, exclusion, open obligation), follow the controlled distinctions in the normative [Guide de lecture](https://github.com/AntheaLiles/k7pl/blob/c88c968e66e5951bbf300efe3e39a515df8d8aa3/spec/Spec/C1/GuideDeLecture.lean). A declaration's metadata records the declared epistemic state and evidence kind; only the corresponding source artefact and a successful, provenance-bearing report establish that an automated check actually ran and passed.
 
 ## Automation preference
 
@@ -51,7 +51,7 @@ A current document describes the state presently claimed by the project. A histo
 
 ## Retained method material
 
-The files in [method/](https://github.com/AntheaLiles/k7pl/tree/4c5577cc410e019b1536f81039caebe489c33435/docs/method) come from the former working folder; their origin is recorded in [the provenance table](history--2026-10-07-provenance-migration). They are written in French and carry their own dates. This index describes them; it does not decide which of their rules remain current.
+The files in [method/](https://github.com/AntheaLiles/k7pl/tree/c88c968e66e5951bbf300efe3e39a515df8d8aa3/docs/method) come from the former working folder; their origin is recorded in [the provenance table](history--2026-10-07-provenance-migration). They are written in French and carry their own dates. This index describes them; it does not decide which of their rules remain current.
 
 - [charte-redaction.md](method--charte-redaction) — writing charter (7 September 2026): sentence-length measurements of the manuscript compared with seven reference style guides, and the rules derived from them.
 - [doctrine.md](method--doctrine) — project doctrine (28 August 2026): the order of prevalence (postulates, then axiom, then proofs) and the author's arbitrations on what is postulated and what is constructed.
