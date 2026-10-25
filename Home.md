@@ -1,4 +1,4 @@
-> This wiki is generated from docs/README.md at commit b2ff79c919d5 (source commit: https://github.com/AntheaLiles/k7pl/commit/b2ff79c919d5cc175410c5ce13d4ec8d512c5a9c). Edit source files in docs/ through a pull request; this wiki is a publication target, not a source of truth.
+> This wiki is generated from wiki/HOME.md at commit 57b1ed3f01f9 (source commit: https://github.com/AntheaLiles/k7pl/commit/57b1ed3f01f9760a3fb467d77cdd66e88ecbf82c). Edit source files in wiki/ through a pull request; this wiki is a publication target, not a source of truth.
 >
 > [Publication provenance](K7PL--Publication) · [Page manifest](Publication-manifest.json)
 
@@ -7,69 +7,154 @@ SPDX-FileCopyrightText: 2026 Cyprien PIERRE
 SPDX-License-Identifier: CC-BY-4.0
 -->
 
-# K7PL Documentation
+# K7PL Wiki
 
-Documentation is organized around the information a reader needs, rather than around the historical production process.
+K7PL (KonSept Programming Language) is a research project on the design and
+formal treatment of a programming language whose specification,
+formalisation, implementation, proofs, and executable tests remain traceable
+but distinct. This wiki is the project's consolidated documentation. It is
+written in English and is the authoring source for project documentation;
+the separate GitHub wiki is regenerated from `wiki/` and must not be edited
+as an independent source of truth.
 
-**Document version:** 1.0.0  
-**Last updated:** 2026-10-13  
-**Audience:** researchers, reviewers, contributors, and readers who need to understand the current K7PL project.
+> **Provenance — Lot 1 (pilot).**
+> Consolidated 2026-10-25 from `docs/README.md`, `docs/ARCHITECTURE.md`,
+> `docs/RESEARCH.md`, and, for status vocabulary only, `docs/ASSURANCE.md`,
+> on `main` at `c56c84509812abe49cd716832f7ccdb750613036`.
+> Status: living and canonical for the topics it covers.
+> Renamed 2026-10-25 from `wiki/README.md` to `wiki/HOME.md` at
+> the owner's request; content unchanged by the rename, except
+> for links pointing to the new name.
+> The Lot 1 sources `docs/README.md`, `docs/ARCHITECTURE.md` and
+> `docs/RESEARCH.md` were deleted in the Lot 1 closing commit after
+> owner validation. Other `docs/` files remain in the repository until
+> their own lot is validated; they are no longer the reference for
+> topics already consolidated here.
 
-## Understand K7PL
+## Start here
 
-Start with:
+Read in this order:
 
-- [Architecture](ARCHITECTURE): project structure, conceptual layers, and relationships between specification, formalisation, implementation, proofs, and tests.
-- [Research](RESEARCH): scientific problem, hypothesis, object, expected contributions, and validation strategy.
-- [K7PL / OS research dossiers](research--k7pl-os--README): ten research briefs on threat modelling, authority, compiler correctness, information flow, concurrency, memory, real-time budgets, failure recovery, OS comparisons, and model checking.
-- [Specification](https://github.com/AntheaLiles/k7pl/tree/b2ff79c919d5cc175410c5ce13d4ec8d512c5a9c/spec): the normative language specification.
-- [Interactive exploration](tracking--INTERACTIVE-EXPLORATION): architecture and current prototype scope.
-- [Interactive exploration plan](tracking--INTERACTIVE-EXPLORATION-PLAN): user stories, acceptance criteria, implementation status and validation gates.
-- [Interactive exploration inventory](tracking--INTERACTIVE-EXPLORATION-INVENTORY): canonical sources, generators, validators and current limits.
-- [Navigation prototype](tracking--NAVIGATION-PROTOTYPE): implementation contract, all-page coverage and deployment/usage limits.
-- [Navigation semantic model](tracking--NAVIGATION-SEMANTIC-MODEL): allowed relation types, provenance and epistemic-status boundaries.
-- [Navigation graph implementation](https://github.com/AntheaLiles/k7pl/blob/b2ff79c919d5cc175410c5ce13d4ec8d512c5a9c/scripts/ci/navigation_graph/README.md): generated HTML graph, node/edge contracts, build commands and validation limits.
-- [Proof visualization roadmap](tracking--PROOF-VISUALIZATION-ROADMAP): Paperproof extraction workspace, static site views, source provenance and remaining extension gates.
-- [Proof visualization coverage matrix](tracking--PROOF-VISUALIZATION-COVERAGE): evidence-based coverage by proof form, tactic, context, data provenance, and HTML/PDF integration.
-- [Proof visualization human review](tracking--PROOF-VISUALIZATION-HUMAN-REVIEW): browser/PDF inspection checklist separate from automated CI evidence.
+1. [Understanding](understanding) — what K7PL is, how the repository
+   is organised, and how specification, formalisation, implementation,
+   proofs, and tests relate.
+2. [Layers](layers) — the canonical definition of the three layers
+   L1, L2, and L3, and what they must not be confused with.
+3. [Research](research) — the scientific problem, hypothesis, object,
+   expected contributions, and validation strategy.
+4. [Vocabulary](vocabulary) — the dedicated page for the lexical,
+   syntactic and semantic research on K7PL's constituents, and
+   for the deep evaluation programme still in progress
+   (formalisation in K, Lean and TLA+ instrumentation, proof
+   linking, theorem validation).
+5. [Semantics](semantics) — the executable K semantics
+   prototype, its bridges to Lean, and the native-boundary
+   model, with their exact limits.
+6. [Publishing](publishing) — how the GitHub wiki is
+   generated from `wiki/`, and what has not been regenerated.
+7. [Bibliography](bibliography) — the cited-works data,
+   its rules, and what was abandoned.
+8. The normative specification in [`spec/`](https://github.com/AntheaLiles/k7pl/tree/57b1ed3f01f9760a3fb467d77cdd66e88ecbf82c/spec) — the only place
+   where language requirements are stated authoritatively. The wiki
+   summarises and points to it; it never replaces it.
 
-## Assess the current state
+Later lots will add, in the same place, consolidated pages for assurance
+and gate C, security, decisions, tracking and review, method, provenance
+and history, and bibliography. Until a topic has its own consolidated
+page, its `docs/` source remains the interim reference for that topic
+only, and must not be silently promoted to a current claim.
 
-- [OpenSSF / supply-chain status](security--OPENSSF-ROADMAP): current remediation gates, BadgeApp preparation and unresolved external validations.
-- [Human actions](security--ACTIONS-HUMAINES): ordered procedure for maintainer-only decisions and publication, plus the separate manual acceptance checklist for interactive navigation.
-- [Status](STATUS): CI-generated factual project state. Do not edit this file manually.
-- [Assurance](ASSURANCE): scientific assurance case, evidence, claims, traceability, and limitations.
-- [Security and supply-chain assurance](security--README): OpenSSF audit, roadmap, threat model, and human actions. Distinct from the scientific assurance case above.
+## Authority rules
 
-## Work on K7PL
+These rules are consolidated from `docs/ARCHITECTURE.md`. They decide
+every conflict between artefacts.
 
-- [Method](METHOD): current methodological rules for producing and evaluating project artefacts.
-- [CONTRIBUTING.md](https://github.com/AntheaLiles/k7pl/blob/b2ff79c919d5cc175410c5ce13d4ec8d512c5a9c/CONTRIBUTING.md): contribution workflow and repository rules.
-- [Figures and rendering](tracking--INTERACTIVE-EXPLORATION-PLAN): figure contract, accessibility rules and the PDF/UA protocol (figures sub-plan); the figure inventory is in [the interactive envelope inventory](tracking--INTERACTIVE-EXPLORATION-INVENTORY), § 7.
-- [src/](https://github.com/AntheaLiles/k7pl/tree/b2ff79c919d5cc175410c5ce13d4ec8d512c5a9c/src): Lean implementation.
-- [tests/](https://github.com/AntheaLiles/k7pl/tree/b2ff79c919d5cc175410c5ce13d4ec8d512c5a9c/tests): executable tests.
+1. Normative commitments in the current specification are authoritative
+   for language requirements.
+2. Formalisation is a representation of identified normative commitments,
+   not a replacement for them.
+3. Implementation behaviour is evidence about the implementation and does
+   not silently redefine the specification.
+4. Proofs establish the propositions they actually prove, in the formal
+   system and environment in which they were checked.
+5. Tests establish the behaviours they actually exercise.
+6. Historical documents provide provenance unless explicitly promoted
+   into current project state.
+7. A change that requires weakening a normative claim merely to make an
+   implementation compile is a specification issue, not an
+   implementation shortcut.
 
-## Review K7PL
+## Status vocabulary
 
-- [peer-review/](peer-review--README): active and retained peer-review material.
-- Current peer-review evidence is consolidated under `peer-review/`; active tracking is maintained under `tracking/`.
+A claim's progress and a statement's epistemic state are two different
+things. Do not deduce one from the other.
 
-## Historical and legacy material
+**Assurance status** (for a claim or workstream, from
+`docs/ASSURANCE.md`): `ESTABLISHED`, `PARTIAL`, `UNDER REVIEW`,
+`IN PROGRESS`, `OPEN`, `BLOCKED`, `NOT STARTED`. `ESTABLISHED` means
+established against explicit criteria and scope; it never means globally
+or absolutely proven.
 
-The documentation tree has been reorganized into explicit epistemic areas: `tracking/`, `history/`, `peer-review/`, `research/`, `method/`, `bibliography/`, `migration/`, `archives/`, and `security/`. No current document should silently become normative merely because it is old or detailed.
+**Statement-level epistemic state** (from the specification's reading
+guide, `spec/Spec/C1/GuideDeLecture.lean`): `proposed`, `under-review`,
+`supported`, `established`, `refuted`, `withdrawn`, `not-applicable`.
+The guide also fixes four kinds of statement — postulate (posed, not
+derived), theorem (a result statement, whose name alone is neither a
+proof nor a validation of scope), commitment (held true without proof,
+and said so), and reading (an organising analogy, with no demonstrative
+force) — plus reserve, obligation, and requirement. Evidence kinds are
+`none`, `written-proof`, `proofsketch`, `literature`, `computation`,
+`counterexample`, and `lean-proof`. A declared state or evidence kind is
+not, by itself, a tool report: a `lean-proof` value does not replace a
+compilation and axiom-audit report for the commit concerned.
 
-The completed coherence-review workstream is preserved as a dated record in [history/2026-10-09-coherence-review.md](history--2026-10-09-coherence-review); its checklist is historical evidence, not an active task list. The closed figure-sheet audit and TikZ proof of concept are likewise retained under `history/`, not as active tracking. The closed figure-sheet audit and TikZ proof of concept are likewise retained under `history/`, not as active tracking. The OpenSSF checklist and initial remediation plan are likewise retained under history/; use the active security roadmap and human-action register for current work.
+**Invalid inferences.** A Lean theorem proved does not mean the
+implementation is proven correct. Passing tests do not mean the
+specification is proven coherent. A successful build does not mean the
+formalisation is complete. A green CI run means the configured checks
+succeeded on their impact scope, not that every K7PL claim is proven.
+Peer review without an identified objection is not a mathematical proof.
 
-See also [archives/](https://github.com/AntheaLiles/k7pl/tree/b2ff79c919d5cc175410c5ce13d4ec8d512c5a9c/docs/archives) for frozen historical implementation material.
+## The frozen rule
 
-See [migration/](migration--README) for the controlled migration register and its execution state.
+Once a topic is consolidated in `wiki/` and its lot is validated, later
+work must use only the consolidated `wiki/` pages for that topic. Do not
+go back to the superseded `docs/` files for a consolidated topic, do not
+reintroduce a dropped claim without a new decision, and do not edit the
+generated GitHub wiki directly. The per-lot correspondence between old
+and new files was recorded in a temporary migration matrix during the
+refactor; that matrix itself was deleted when the whole refactor was
+closed on 2026-10-25, as decided for this project, and survives in
+git history.
 
-The interactive exploration project is tracked in [tracking/INTERACTIVE-EXPLORATION-PLAN.md](tracking--INTERACTIVE-EXPLORATION-PLAN).
+## Open points carried from Lot 1
 
-## Documentation model
-
-The current human navigation path is:
-
-Repository `README.md` → `docs/ARCHITECTURE.md` → `docs/RESEARCH.md` / `spec/` → `docs/ASSURANCE.md` → `docs/STATUS.md`
-
-This path is an entry point, not a replacement for the normative specification or the detailed evidence held in the supporting registers.
+- Sedimentation in [layers.md](layers) is presented as the
+  project's method of reasoning from the Prolegomena, neither open
+  nor closed as a theorem would be. What remains open is the graded
+  sedimentation theorem and the related functor and glued-category
+  constructions, listed there separately.
+- A second textual point, now resolved in [layers](layers):
+  `AxiomatiqueGerminale.lean` previously said "la couche 2 est pure
+  par construction"; the owner confirmed L3 is pure and terminating
+  and L2 is productive with algebraic effects, and the sentence was
+  corrected to "la couche 3" in the Lot 1 closing commit.
+- Assurance is validated and its source deleted in the
+  conservative Lot 2 closing ([assurance](assurance)).
+  Security and decisions remain drafts in Lot 2
+  ([security](security), [decisions](decisions)), pending
+  owner validation; their `docs/` sources remain the interim
+  references and are not deleted by this closing.
+- Method is consolidated in [method](method). Tracking and
+  review are partially consolidated: peer-review evidence in
+  [assurance](assurance), research programmes in
+  [research](research), the itemised tracking register in
+  [decisions](decisions), and the navigation model above in
+  [understanding](understanding). Their live registers
+  (decisions, card statuses, master plan, statement migration,
+  proof visualisation, navigation backlog) are kept in `docs/`
+  until their own closing criteria are met, and are interim
+  references only, pending their lots. Provenance and
+  bibliography are not yet consolidated.
+- `wiki/STATUS.md` is generated by CI and must not be edited by hand.
+  Its generated successor in `wiki/` is a decision for a later lot.

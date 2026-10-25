@@ -1,12 +1,18 @@
 # Documentation index: overview
 
-Generated from the canonical K7PL docs/ tree.
+Generated from the canonical K7PL wiki/ tree.
 
-- [K7PL Architecture](ARCHITECTURE) (ARCHITECTURE.md)
-- [K7PL Scientific Assurance Case](ASSURANCE) (ASSURANCE.md)
-- [K operational semantics — prototype](formal-semantics) (formal-semantics.md)
-- [K7PL Method](METHOD) (METHOD.md)
-- [Document provenance](PROVENANCE) (PROVENANCE.md)
-- [K7PL Research](RESEARCH) (RESEARCH.md)
-- [K7PL Status](STATUS) (STATUS.md)
-- [GitHub Wiki publication](WIKI-PUBLICATION) (WIKI-PUBLICATION.md)
+- [Assurance](assurance) (assurance.md)
+- [Bibliography](bibliography) (bibliography.md)
+- [Decisions](decisions) (decisions.md)
+- [The Three Layers](layers) (layers.md)
+- [Method](method) (method.md)
+- [Lexical primitives](primitives) (primitives.md)
+- [Publishing](publishing) (publishing.md)
+- [Vocabulary questions](questions) (questions.md)
+- [Research](research) (research.md)
+- [Roadmap](roadmap) (roadmap.md)
+- [Security](security) (security.md)
+- [Formal semantics](semantics) (semantics.md)
+- [Understanding K7PL](understanding) (understanding.md)
+- [Vocabulary](vocabulary) (vocabulary.md)

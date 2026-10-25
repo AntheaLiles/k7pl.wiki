@@ -1,8 +1,8 @@
 # K7PL wiki publication
 
-- Canonical source: docs/ at commit b2ff79c919d5 (https://github.com/AntheaLiles/k7pl/commit/b2ff79c919d5cc175410c5ce13d4ec8d512c5a9c).
+- Canonical source: wiki/ at commit 57b1ed3f01f9 (https://github.com/AntheaLiles/k7pl/commit/57b1ed3f01f9760a3fb467d77cdd66e88ecbf82c).
 - Source of truth: the repository, changed through pull requests.
-- Export scope: every file below docs/ except docs/archives/**.
+- Export scope: every file below wiki/ except wiki/archives/** and the temporary _migration-matrix.md.
 - Markdown pages use deterministic, collision-checked wiki names; source paths and SHA-256 hashes are recorded in Publication-manifest.json.
 - Non-Markdown files are copied under assets/ and hashed in the manifest.
 - Links to excluded archive files point back to the immutable source commit.
@@ -10,9 +10,9 @@
 
 ## Export counts
 
-- Markdown source pages: 278
-- Non-Markdown resources: 10
-- Generated indexes: 14
-- Excluded directory: docs/archives/
+- Markdown source pages: 15
+- Non-Markdown resources: 2
+- Generated indexes: 1
+- Excluded directory: wiki/archives/
 
 The manifest records source paths, output paths, source digests, and published digests. It does not claim that GitHub's renderer validates Markdown semantics or external URLs.
