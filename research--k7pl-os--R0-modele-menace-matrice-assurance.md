@@ -19,7 +19,7 @@ Un modèle de menace versionné et une matrice comprenant : propriété ; advers
 ## Sources
 
 - [STATUS.md](STATUS), [ASSURANCE.md](ASSURANCE), [DASHBOARD.md](tracking--DASHBOARD)
-- [Architecture système C4](https://github.com/AntheaLiles/k7pl/blob/c56c84509812abe49cd716832f7ccdb750613036/spec/Spec/C4/EchelleDuSysteme.lean)
+- [Architecture système C4](https://github.com/AntheaLiles/k7pl/blob/b2ff79c919d5cc175410c5ce13d4ec8d512c5a9c/spec/Spec/C4/EchelleDuSysteme.lean)
 
 ## Critère de sortie
 

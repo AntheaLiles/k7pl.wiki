@@ -49,7 +49,7 @@ See [ASSURANCE.md](ASSURANCE) and [STATUS.md](STATUS).
 
 Open questions include the characterization of the mathematical foundations, the architecture of formal semantics, completeness of specification-to-formalisation correspondence, and properties for which implementation conformance can ultimately be established.
 
-Detailed research history is kept in [research/](https://github.com/AntheaLiles/k7pl/tree/c56c84509812abe49cd716832f7ccdb750613036/docs/research) (working analyses, research questions and corpus notes), [bibliography/](https://github.com/AntheaLiles/k7pl/tree/c56c84509812abe49cd716832f7ccdb750613036/docs/bibliography) (the machine-readable bibliography and former sourcing lists), [peer-review/](peer-review--README) and [history/](history--README). This material is provenance and evidence; it does not become a current research claim merely by being retained.
+Detailed research history is kept in [research/](https://github.com/AntheaLiles/k7pl/tree/b2ff79c919d5cc175410c5ce13d4ec8d512c5a9c/docs/research) (working analyses, research questions and corpus notes), [bibliography/](https://github.com/AntheaLiles/k7pl/tree/b2ff79c919d5cc175410c5ce13d4ec8d512c5a9c/docs/bibliography) (the machine-readable bibliography and former sourcing lists), [peer-review/](peer-review--README) and [history/](history--README). This material is provenance and evidence; it does not become a current research claim merely by being retained.
 
 ## Research and bibliography material
 
