@@ -4,6 +4,7 @@
 - [Understanding](understanding)
 - [Layers](layers)
 - [Research](research)
+- [Status](STATUS)
 
 ### Source tree indexes
 - [overview](K7PL--Index--overview)

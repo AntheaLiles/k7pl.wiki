@@ -14,5 +14,6 @@ Generated from the canonical K7PL wiki/ tree.
 - [Roadmap](roadmap) (roadmap.md)
 - [Security](security) (security.md)
 - [Formal semantics](semantics) (semantics.md)
+- [K7PL Status](STATUS) (STATUS.md)
 - [Understanding K7PL](understanding) (understanding.md)
 - [Vocabulary](vocabulary) (vocabulary.md)

@@ -17,7 +17,7 @@ ratify a name or authorise a renaming on its own.
 
 ## Authority
 
-- The normative language is stated in [`spec/`](https://github.com/AntheaLiles/k7pl/tree/57b1ed3f01f9760a3fb467d77cdd66e88ecbf82c/spec) only.
+- The normative language is stated in [`spec/`](https://github.com/AntheaLiles/k7pl/tree/2c155fbcc082d98c0e50c625baec4588602b19c0/spec) only.
   For a fact about the current language, start there, at the
   revision in force.
 - The status of a choice is stated in
