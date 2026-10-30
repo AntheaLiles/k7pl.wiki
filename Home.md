@@ -1,4 +1,4 @@
-> This wiki is generated from wiki/HOME.md at commit 2c155fbcc082 (source commit: https://github.com/AntheaLiles/k7pl/commit/2c155fbcc082d98c0e50c625baec4588602b19c0). Edit source files in wiki/ through a pull request; this wiki is a publication target, not a source of truth.
+> This wiki is generated from wiki/HOME.md at commit 2fbf609f6f3e (source commit: https://github.com/AntheaLiles/k7pl/commit/2fbf609f6f3e67ffe011a3f28fd247526684155a). Edit source files in wiki/ through a pull request; this wiki is a publication target, not a source of truth.
 >
 > [Publication provenance](K7PL--Publication) · [Page manifest](Publication-manifest.json)
 
@@ -54,7 +54,7 @@ Read in this order:
    generated from `wiki/`, and what has not been regenerated.
 7. [Bibliography](bibliography) — the cited-works data,
    its rules, and what was abandoned.
-8. The normative specification in [`spec/`](https://github.com/AntheaLiles/k7pl/tree/2c155fbcc082d98c0e50c625baec4588602b19c0/spec) — the only place
+8. The normative specification in [`spec/`](https://github.com/AntheaLiles/k7pl/tree/2fbf609f6f3e67ffe011a3f28fd247526684155a/spec) — the only place
    where language requirements are stated authoritatively. The wiki
    summarises and points to it; it never replaces it.
 

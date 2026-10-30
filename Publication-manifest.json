@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "AntheaLiles/k7pl",
-  "source_ref": "2c155fbcc082d98c0e50c625baec4588602b19c0",
-  "source_commit_url": "https://github.com/AntheaLiles/k7pl/commit/2c155fbcc082d98c0e50c625baec4588602b19c0",
+  "source_ref": "2fbf609f6f3e67ffe011a3f28fd247526684155a",
+  "source_commit_url": "https://github.com/AntheaLiles/k7pl/commit/2fbf609f6f3e67ffe011a3f28fd247526684155a",
   "source_directory": "wiki/",
   "excluded_paths": [
     "wiki/archives/**"
@@ -49,7 +49,7 @@
       "target": "Home.md",
       "kind": "page",
       "source_sha256": "6b36597074cec65a40dc7c7f02815ac7a96751122c4bfe842edf19952f223a98",
-      "published_sha256": "9362d3fd1e8402784885ae7e7854f2a3a5f3400045006ddac98977a284ddcf96"
+      "published_sha256": "a1fb66481ce4285b72caa262a1289078e3c629c77d5dfc99d3fc0e518f5be467"
     },
     {
       "source": "wiki/layers.md",
@@ -125,8 +125,8 @@
       "source": "wiki/STATUS.md",
       "target": "STATUS.md",
       "kind": "page",
-      "source_sha256": "0a1dd2c89bb7dc9bc37c6565f420b9049af67206bf07e2de9b5b9526ff006217",
-      "published_sha256": "0a1dd2c89bb7dc9bc37c6565f420b9049af67206bf07e2de9b5b9526ff006217"
+      "source_sha256": "d3df19fcf8414c91959d94d5e5f863c41f730519b0bc51139b19afb2bd04699e",
+      "published_sha256": "33369dc7c16e872a10fbd80d0b0b9e2679a819965da6fb12af6b6cf19b78f9d6"
     },
     {
       "source": "wiki/understanding.md",
@@ -140,7 +140,7 @@
       "target": "vocabulary.md",
       "kind": "page",
       "source_sha256": "18ec8ef5c3961af8946863966d35608120a4becd1409c8913eece11b89f0015c",
-      "published_sha256": "15b60fab5c30fdadb9689e3bdfa11caf38b00bf7827d5bb810a0eaa9aad5f089"
+      "published_sha256": "3eee4256aa5fd1f53b71df06075af21b9134f3e76a099ba747cdf8dded4feb13"
     }
   ]
 }
