@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "AntheaLiles/k7pl",
-  "source_ref": "2fbf609f6f3e67ffe011a3f28fd247526684155a",
-  "source_commit_url": "https://github.com/AntheaLiles/k7pl/commit/2fbf609f6f3e67ffe011a3f28fd247526684155a",
+  "source_ref": "7dbbe29eb0d640cde19498219e79564b635d130c",
+  "source_commit_url": "https://github.com/AntheaLiles/k7pl/commit/7dbbe29eb0d640cde19498219e79564b635d130c",
   "source_directory": "wiki/",
   "excluded_paths": [
     "wiki/archives/**"
@@ -49,7 +49,7 @@
       "target": "Home.md",
       "kind": "page",
       "source_sha256": "6b36597074cec65a40dc7c7f02815ac7a96751122c4bfe842edf19952f223a98",
-      "published_sha256": "a1fb66481ce4285b72caa262a1289078e3c629c77d5dfc99d3fc0e518f5be467"
+      "published_sha256": "c55f77d69280a61c79554ac4d07d2f9c6dd710225d959957df8531269b03f94c"
     },
     {
       "source": "wiki/layers.md",
@@ -118,15 +118,15 @@
       "source": "wiki/semantics.md",
       "target": "semantics.md",
       "kind": "page",
-      "source_sha256": "a29e0f67452e60d0814119416745ce74e2eb7c8a99c3dae4b9aa5d5177831e21",
-      "published_sha256": "a29e0f67452e60d0814119416745ce74e2eb7c8a99c3dae4b9aa5d5177831e21"
+      "source_sha256": "800a758fe41d26de19e77817717cdf6bb2525ce4afb31d9a4188357147eb8dfb",
+      "published_sha256": "800a758fe41d26de19e77817717cdf6bb2525ce4afb31d9a4188357147eb8dfb"
     },
     {
       "source": "wiki/STATUS.md",
       "target": "STATUS.md",
       "kind": "page",
       "source_sha256": "d3df19fcf8414c91959d94d5e5f863c41f730519b0bc51139b19afb2bd04699e",
-      "published_sha256": "33369dc7c16e872a10fbd80d0b0b9e2679a819965da6fb12af6b6cf19b78f9d6"
+      "published_sha256": "249b2041f5578cf742360dc9f5b03f15d87be7a89d6020d66ff9dcc48458096f"
     },
     {
       "source": "wiki/understanding.md",
@@ -140,7 +140,7 @@
       "target": "vocabulary.md",
       "kind": "page",
       "source_sha256": "18ec8ef5c3961af8946863966d35608120a4becd1409c8913eece11b89f0015c",
-      "published_sha256": "3eee4256aa5fd1f53b71df06075af21b9134f3e76a099ba747cdf8dded4feb13"
+      "published_sha256": "9f117105df51cb00802e08e3ab3600fcaa253c884b0bf80a6b727da71c274dd6"
     }
   ]
 }
