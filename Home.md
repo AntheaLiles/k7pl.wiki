@@ -1,4 +1,4 @@
-> This wiki is generated from wiki/HOME.md at commit 7dbbe29eb0d6 (source commit: https://github.com/AntheaLiles/k7pl/commit/7dbbe29eb0d640cde19498219e79564b635d130c). Edit source files in wiki/ through a pull request; this wiki is a publication target, not a source of truth.
+> This wiki is generated from wiki/HOME.md at commit fefdab00918d (source commit: https://github.com/AntheaLiles/k7pl/commit/fefdab00918da1e808b2e0300b95e3f33bb46eff). Edit source files in wiki/ through a pull request; this wiki is a publication target, not a source of truth.
 >
 > [Publication provenance](K7PL--Publication) · [Page manifest](Publication-manifest.json)
 
@@ -54,7 +54,7 @@ Read in this order:
    generated from `wiki/`, and what has not been regenerated.
 7. [Bibliography](bibliography) — the cited-works data,
    its rules, and what was abandoned.
-8. The normative specification in [`spec/`](https://github.com/AntheaLiles/k7pl/tree/7dbbe29eb0d640cde19498219e79564b635d130c/spec) — the only place
+8. The normative specification in [`spec/`](https://github.com/AntheaLiles/k7pl/tree/fefdab00918da1e808b2e0300b95e3f33bb46eff/spec) — the only place
    where language requirements are stated authoritatively. The wiki
    summarises and points to it; it never replaces it.
 
@@ -96,7 +96,7 @@ established against explicit criteria and scope; it never means globally
 or absolutely proven.
 
 **Statement-level epistemic state** (from the specification's reading
-guide, `spec/Spec/C1/GuideDeLecture.lean`): `proposed`, `under-review`,
+guide, `spec/Spec/C1/ReadingGuide.lean`): `proposed`, `under-review`,
 `supported`, `established`, `refuted`, `withdrawn`, `not-applicable`.
 The guide also fixes four kinds of statement — postulate (posed, not
 derived), theorem (a result statement, whose name alone is neither a
@@ -135,7 +135,7 @@ git history.
   sedimentation theorem and the related functor and glued-category
   constructions, listed there separately.
 - A second textual point, now resolved in [layers](layers):
-  `AxiomatiqueGerminale.lean` previously said "la couche 2 est pure
+  `GerminalAxiomatics.lean` previously said "la couche 2 est pure
   par construction"; the owner confirmed L3 is pure and terminating
   and L2 is productive with algebraic effects, and the sentence was
   corrected to "la couche 3" in the Lot 1 closing commit.
